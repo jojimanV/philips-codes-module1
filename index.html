@@ -432,8 +432,8 @@ function answer(sec, k, btn) {
   }
 }
 
-// Final assessment link (Microsoft Forms). Empty until the form exists.
-const FINAL_A_URL = '';
+// Final assessment link (Microsoft Forms). Philips order codes, Version A.
+const FINAL_A_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=YC-UtKJGXUqygIdrMyIvEg6P84aBTqNOsxEae7NpMvdUOElPMlRaRUtYRTFKVk02TjRFUkZCMFZGQy4u';
 
 // Completion code: same maths as the Excel check formula.
 // n = MOD(SUM(CODE(char_i) * (7*i + 13)) * 7919 + 7727, 36^5), code = "PC-" & BASE(n, 36, 5)
@@ -460,8 +460,8 @@ function drawDone() {
     <p>Completed on ${esc(d.toLocaleDateString(undefined, {day: 'numeric', month: 'long', year: 'numeric'}))} by <b>${esc(st.email.trim().toLowerCase())}</b>.</p>
     <div class="codebox"><small>Your completion code</small><b id="code">${esc(code)}</b>
       <button class="cta sec2" id="cp">Copy code</button></div>
-    <p>Keep this code. It shows that you finished every slide, exercise and check question.</p>
-    ${FINAL_A_URL ? `<div class="row"><a class="cta" id="fa" href="${esc(FINAL_A_URL)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Start final assessment (Version A) ▶</a></div>` : ''}
+    <p>Keep this code. The final assessment asks for it. Pass mark is 18 of 20.</p>
+    ${FINAL_A_URL ? `<div class="row"><a class="cta" id="fa" href="${esc(FINAL_A_URL)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Start final assessment ▶</a></div>` : ''}
     <div class="row" style="margin-top:8px"><button class="cta sec2" id="again">Restart module</button></div></div>`;
   $('#cp').onclick = async () => { try { await navigator.clipboard.writeText(code); $('#cp').textContent = 'Copied'; } catch (e) { $('#cp').textContent = 'Copy not allowed, write it down'; } };
   $('#again').onclick = () => { st = {at: 0, max: 0, heard: {}, rate: st.rate, cap: st.cap, email: st.email}; save(); go(0, true); };
