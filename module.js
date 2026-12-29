@@ -9,7 +9,7 @@ window.MODULE = {
  "slides": [
   {
    "sec": 0,
-   "title": "Philips order codes",
+   "title": "Philips IntelliVue Options & Accessories",
    "layout": "cover",
    "blocks": [
     {
@@ -29,21 +29,21 @@ window.MODULE = {
     }
    ],
    "captions": [
-    "Welcome. This module is about Philips order codes: what each code is for, and what it is not for.",
+    "Welcome to Philips IntelliVue Options and Accessories. This module shows what each order code is for, and what it is not for.",
     "It is made for coordinators. You will read a code, know its job, and spot a code that does not fit.",
     "First you listen, then you press. Almost every slide has something for you to do.",
     "Everything comes from two UMEDIC guides: the IntelliVue option guide, and the accessories catalogue, both 2026."
    ],
    "cues": [
     0.6,
-    8.9,
-    17.53,
-    24.0
+    10.57,
+    19.2,
+    25.68
    ],
-   "dur": 32.99,
+   "dur": 34.66,
    "audio": "audio/s01.mp3",
-   "bytes": 231541,
-   "total": 231541
+   "bytes": 243244,
+   "total": 243244
   },
   {
    "sec": 0,
