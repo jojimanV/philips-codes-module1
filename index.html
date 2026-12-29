@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Philips IntelliVue Options &amp; Accessories</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="claude:search" content="Interactive narrated training module for coordinators: Philips IntelliVue option codes and monitoring accessories. What each order code is for and not for, with press, match and check-the-order exercises and a completion code.">
+<meta name="claude:search" content="Interactive narrated training module for coordinators: Philips IntelliVue option codes and monitoring accessories. What each order code is for and not for, with press and read-the-code exercises and a completion code.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -119,6 +119,7 @@ tr.it.now{box-shadow:none;background:none}
 .opts button.good{border-color:var(--ok);background:light-dark(#dcf3ec,#12433a)}
 .fb{font-weight:600;min-height:24px}.fb.bad{color:var(--bad)}.fb.good{color:var(--ok)}
 .fb small{display:block;font-weight:400;color:var(--ink);margin-top:4px}
+.qimg{width:100%;max-width:260px;height:170px;object-fit:contain;background:#fff;border-radius:12px;padding:10px}
 #em{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);max-width:420px;width:100%}
 #em:focus-visible{outline:3px solid var(--org);outline-offset:2px}
 .codebox{background:var(--navy);color:#fff;border-radius:14px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
@@ -190,14 +191,14 @@ ol.next{margin:0;padding-left:22px;display:grid;gap:6px;font-size:17px}
 
 <audio id="au2" preload="auto"></audio>
 
-<script src="module.js"></script>
+<script src="module.js?v=4"></script>
 <script>
 {
 const M = window.MODULE, $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const au = $('#au'), stage = $('#stage');
 const pic = p => (window.IMG || {})[p] || esc(p);
-const KEY = 'philips-codes-m1-v1';
+const KEY = 'philips-codes-m1-v2';
 
 // Steps: slides, then a check after the last slide of each section that has checks.
 const steps = [];
@@ -256,7 +257,7 @@ function drawAct() {
   const i = steps[cur].i, a = M.slides[i].act, q = a.rounds[ri], multi = Array.isArray(q.a);
   stage.innerHTML = `<div class="chk"><div class="sec">${esc(M.sections[M.slides[i].sec])} · Slide ${i + 1} of ${M.slides.length} · ${esc(a.title)}</div>
     <div class="dots" role="img" aria-label="Item ${ri + 1} of ${a.rounds.length}">${a.rounds.map((_, k) => `<i class="${k < ri ? 'on' : k === ri ? 'cur' : ''}"></i>`).join('')}<span>${ri + 1} of ${a.rounds.length}</span></div>
-    <h2>${esc(q.q)}</h2>${multi ? '<div class="qn">Tick all that fit, then press Check.</div>' : ''}
+    ${q.img ? `<img class="qimg" src="${pic(q.img)}" alt="">` : ''}<h2>${esc(q.q)}</h2>${multi ? '<div class="qn">Tick all that fit, then press Check.</div>' : ''}
     <div class="opts${q.o.every(o => o.length < 14) ? ' short' : ''}">${q.o.map((o, k) => `<button data-k="${k}"${multi ? ' aria-pressed="false"' : ''}>${esc(o)}</button>`).join('')}</div>
     <div class="fb" id="fb"></div>
     <div class="row" id="qnav">${multi ? '<button class="cta" id="mchk">Check</button>' : ''}</div></div>`;
@@ -388,7 +389,7 @@ const packs = {};
 // One mp3 per slide: narration first, then the press clips. Cut it into blobs so seeking works on any host.
 function loadPack(i) {
   const s = M.slides[i];
-  return packs[i] ||= fetch(s.audio).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => {
+  return packs[i] ||= fetch(s.audio + '?v=4').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => {
     const cut = (x, y) => URL.createObjectURL(new Blob([b.slice(x, y)], {type: 'audio/mpeg'}));
     const t = s.blocks.find(k => k.type === 'tiles');
     const off = b.byteLength - s.total;   // a host may add a tag at the front of the mp3; offsets then move by that much

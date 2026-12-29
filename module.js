@@ -16,7 +16,7 @@ window.MODULE = {
      "type": "list",
      "items": [
       {
-       "t": "For coordinators: read a code, know its job, spot a code that does not fit"
+       "t": "For coordinators: see a code, know what it is and what it is for"
       },
       {
        "t": "Listen, then press. Every slide has something for you to do"
@@ -30,20 +30,20 @@ window.MODULE = {
    ],
    "captions": [
     "Welcome to Philips IntelliVue Options and Accessories. This module shows what each order code is for, and what it is not for.",
-    "It is made for coordinators. You will read a code, know its job, and spot a code that does not fit.",
+    "It is made for coordinators. You will see a code, and know what it is and what it is for.",
     "First you listen, then you press. Almost every slide has something for you to do.",
     "Everything comes from two UMEDIC guides: the IntelliVue option guide, and the accessories catalogue, both 2026."
    ],
    "cues": [
     0.6,
     10.57,
-    19.2,
-    25.68
+    17.92,
+    24.4
    ],
-   "dur": 34.66,
+   "dur": 33.38,
    "audio": "audio/s01.mp3",
-   "bytes": 243244,
-   "total": 243244
+   "bytes": 234284,
+   "total": 234284
   },
   {
    "sec": 0,
@@ -61,22 +61,22 @@ window.MODULE = {
       },
       {
        "k": "2",
-       "t": "Say what it is for",
+       "t": "Know the options",
        "d": "One plain sentence for each code family",
        "no": "",
        "img": ""
       },
       {
        "k": "3",
-       "t": "Say what it is not for",
-       "d": "Spot codes that cannot go together, or are ordered twice",
+       "t": "Know the accessories",
+       "d": "What each group is, and where it is used",
        "no": "",
        "img": ""
       },
       {
        "k": "4",
-       "t": "Know when to ask",
-       "d": "Stop the order and ask the product specialist",
+       "t": "Follow the sales configuration",
+       "d": "You read it and understand it. You do not build it",
        "no": "",
        "img": ""
       }
@@ -86,7 +86,7 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Your part is the code, not clinical advice. What the patient needs is decided by the hospital, with sales and the product specialist."
+       "t": "Sales makes the configuration. You follow it. Something not clear? Ask the sales person."
       }
      ]
     }
@@ -94,23 +94,23 @@ window.MODULE = {
    "captions": [
     "Here is what you will be able to do.",
     "One. Read a code. Tell a monitor, an option and an accessory apart, by the code alone.",
-    "Two. Say what it is for, in one plain sentence.",
-    "Three. Say what it is not for. Spot codes that cannot go together, or are ordered twice.",
-    "Four. Know when to stop the order, and ask the product specialist.",
-    "Your part is the code, not clinical advice. What the patient needs is decided by the hospital, with sales and the product specialist."
+    "Two. Know the options: what each code family is for, in one plain sentence.",
+    "Three. Know the accessories: what each group is, and where it is used.",
+    "Four. Follow the configuration from sales. You read it and understand it. You do not build it.",
+    "Sales makes the configuration, and you follow it. If something is not clear, ask the sales person."
    ],
    "cues": [
     0.6,
     3.84,
     11.91,
-    16.98,
-    24.94,
-    31.11
+    18.9,
+    25.19,
+    33.97
    ],
-   "dur": 41.53,
+   "dur": 42.12,
    "audio": "audio/s02.mp3",
-   "bytes": 291335,
-   "total": 291335
+   "bytes": 295541,
+   "total": 295541
   },
   {
    "sec": 0,
@@ -134,12 +134,12 @@ window.MODULE = {
       {
        "k": "H12",
        "t": "Option code alone",
-       "d": "A letter plus two characters. H12 = Intensive Care Software.",
-       "no": "Not enough to order: the same code exists on several monitors.",
+       "d": "A letter plus two characters. H12 = Intensive Care Software. It can appear on several monitors.",
+       "no": "",
        "img": "",
        "clip": [
         94808,
-        182257
+        169092
        ]
       },
       {
@@ -149,8 +149,8 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        182257,
-        247032
+        169092,
+        233867
        ]
       },
       {
@@ -160,8 +160,8 @@ window.MODULE = {
        "no": "",
        "img": "img/989803144371.jpg",
        "clip": [
-        247032,
-        301019
+        233867,
+        287854
        ]
       },
       {
@@ -171,13 +171,66 @@ window.MODULE = {
        "no": "Not a second product.",
        "img": "",
        "clip": [
-        301019,
-        352811
+        287854,
+        339646
        ]
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: what kind of code is it?",
+    "rounds": [
+     {
+      "q": "867030",
+      "o": [
+       "Base product",
+       "Option code",
+       "Accessory"
+      ],
+      "a": 0,
+      "why": "6 digits = base product. 867030 is the IntelliVue X3.",
+      "hint": "Count the digits.",
+      "img": null
+     },
+     {
+      "q": "J35",
+      "o": [
+       "Base product",
+       "Option code",
+       "Accessory"
+      ],
+      "a": 1,
+      "why": "A letter plus two characters = option.",
+      "hint": "It starts with a letter.",
+      "img": null
+     },
+     {
+      "q": "989803147851",
+      "o": [
+       "Base product",
+       "Option code",
+       "Accessory"
+      ],
+      "a": 2,
+      "why": "12 digits, starts with 989803 = accessory.",
+      "hint": "Count the digits.",
+      "img": null
+     },
+     {
+      "q": "866066_H22",
+      "o": [
+       "An accessory with its colour",
+       "Base product + option",
+       "Two monitors"
+      ],
+      "a": 1,
+      "why": "866066 is the monitor, H22 is the option.",
+      "hint": "Look at both sides of the underscore.",
+      "img": null
+     }
+    ]
+   },
    "captions": [
     "Read the code first. Press each code to see what it is."
    ],
@@ -187,142 +240,7 @@ window.MODULE = {
    "dur": 6.13,
    "audio": "audio/s03.mp3",
    "bytes": 43564,
-   "total": 352811
-  },
-  {
-   "sec": 0,
-   "title": "Three order rules in the option guide",
-   "blocks": [
-    {
-     "type": "cards",
-     "items": [
-      {
-       "k": "1",
-       "t": "Pick one - Required",
-       "d": "Exactly one must be on the order. Example: SP1, SP5 or SP6 on X3, MMX and MX100.",
-       "no": "None, or two of them, is wrong",
-       "img": ""
-      },
-      {
-       "k": "2",
-       "t": "Pick one - Optional",
-       "d": "Zero or one. Example: H02, H12, H22, H32 or H42 on the MX450.",
-       "no": "Two H codes is wrong",
-       "img": ""
-      },
-      {
-       "k": "3",
-       "t": "Any - Optional",
-       "d": "Add only what the customer needs. Example: J35 Wi-Fi, E24 extra battery.",
-       "no": "Do not add “just in case”",
-       "img": ""
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "items": [
-      {
-       "t": "Rules change by monitor. Care area software (H) is required on MX750 and X3, but optional on MX450, MX500, MX550 and MX850."
-      }
-     ]
-    }
-   ],
-   "act": {
-    "title": "Your turn: which rule?",
-    "rounds": [
-     {
-      "q": "SP1 / SP5 / SP6 on an X3",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 0,
-      "why": "Every X3 needs exactly one SpO2 technology.",
-      "hint": "Can an X3 go out without an SpO2 technology?",
-      "img": null
-     },
-     {
-      "q": "H codes on an MX450",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 1,
-      "why": "On the MX450 you may have one H code, or none.",
-      "hint": "H is required on MX750 and X3. What about MX450?",
-      "img": null
-     },
-     {
-      "q": "J35 Wi-Fi on an MX550",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 2,
-      "why": "Wi-Fi is an extra. Add it only if the customer asks.",
-      "hint": "It is an extra, not a choice between codes.",
-      "img": null
-     },
-     {
-      "q": "H codes on an MX750",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 0,
-      "why": "The MX750 must have one H code.",
-      "hint": "The MX750 is one of the two products where H is a must.",
-      "img": null
-     },
-     {
-      "q": "E24 extra battery on an X3",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 2,
-      "why": "An extra battery is optional.",
-      "hint": "It is an extra.",
-      "img": null
-     },
-     {
-      "q": "A12 / A16 waves on an MX850",
-      "o": [
-       "Pick one - Required",
-       "Pick one - Optional",
-       "Any - Optional"
-      ],
-      "a": 0,
-      "why": "The MX850 must have one waves code.",
-      "hint": "The MX850 cannot be ordered without a waves code.",
-      "img": null
-     }
-    ]
-   },
-   "captions": [
-    "Every group of options follows one of three rules.",
-    "Pick one, required. Exactly one must be on the order. Example: SP1, SP5 or SP6 on the X3, MMX and MX100. None is wrong, and two is wrong.",
-    "Pick one, optional. Zero or one. Example: the care area software on the MX450. Two H codes is wrong.",
-    "Any, optional. Add only what the customer needs, for example Wi-Fi or an extra battery.",
-    "Be careful. Rules change by monitor. The H code is required on the MX750 and X3, but optional on the MX450, MX500, MX550 and MX850."
-   ],
-   "cues": [
-    0.6,
-    5.42,
-    22.12,
-    33.43,
-    41.18
-   ],
-   "dur": 56.44,
-   "audio": "audio/s04.mp3",
-   "bytes": 395747,
-   "total": 395747
+   "total": 339646
   },
   {
    "sec": 1,
@@ -379,23 +297,23 @@ window.MODULE = {
       {
        "k": "866471",
        "t": "IntelliVue MX750",
-       "d": "19 inch high-acuity monitor. Needs one A code and one H code.",
+       "d": "19 inch high-acuity monitor.",
        "no": "It does not measure on its own.",
        "img": "img/866471.jpg",
        "clip": [
         363189,
-        436741
+        418090
        ]
       },
       {
        "k": "866470",
        "t": "IntelliVue MX850",
-       "d": "22 inch flagship high-acuity monitor. Needs one A code.",
+       "d": "22 inch flagship high-acuity monitor.",
        "no": "It does not measure on its own.",
        "img": "img/866470.jpg",
        "clip": [
-        436741,
-        507185
+        418090,
+        475368
        ]
       },
       {
@@ -405,8 +323,8 @@ window.MODULE = {
        "no": "It is not a big bedside screen.",
        "img": "img/867030.jpg",
        "clip": [
-        507185,
-        583846
+        475368,
+        552029
        ]
       },
       {
@@ -416,13 +334,66 @@ window.MODULE = {
        "no": "Not listed as a standalone monitor.",
        "img": "img/867036.jpg",
        "clip": [
-        583846,
-        653741
+        552029,
+        621924
        ]
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: what is it?",
+    "rounds": [
+     {
+      "q": "867030",
+      "o": [
+       "Measurement module that also works by itself for transport",
+       "22 inch bedside monitor",
+       "Printer module"
+      ],
+      "a": 0,
+      "why": "867030 = IntelliVue X3.",
+      "hint": "It is small and it can travel.",
+      "img": "img/867030.jpg"
+     },
+     {
+      "q": "866470",
+      "o": [
+       "12 inch ward monitor",
+       "22 inch high-acuity monitor",
+       "Measurement module"
+      ],
+      "a": 1,
+      "why": "866470 = IntelliVue MX850, the biggest screen.",
+      "hint": "It is the flagship.",
+      "img": "img/866470.jpg"
+     },
+     {
+      "q": "867036",
+      "o": [
+       "Bedside screen",
+       "Battery pack",
+       "Measurement module that plugs into the MX monitors"
+      ],
+      "a": 2,
+      "why": "867036 = IntelliVue MMX.",
+      "hint": "It has sockets, but no screen.",
+      "img": "img/867036.jpg"
+     },
+     {
+      "q": "867033",
+      "o": [
+       "Compact transport and bedside monitor",
+       "Module rack",
+       "15 inch operating room monitor"
+      ],
+      "a": 0,
+      "why": "867033 = IntelliVue MX100. Its measurements are built in.",
+      "hint": "It is compact.",
+      "img": "img/867033.jpg"
+     }
+    ]
+   },
    "captions": [
     "Eight products, eight base codes. Press each picture. Listen for two things: what it is for, and what it is not."
    ],
@@ -430,9 +401,9 @@ window.MODULE = {
     0.6
    ],
    "dur": 10.6,
-   "audio": "audio/s05.mp3",
+   "audio": "audio/s04.mp3",
    "bytes": 74832,
-   "total": 653741
+   "total": 621924
   },
   {
    "sec": 1,
@@ -451,14 +422,14 @@ window.MODULE = {
       {
        "k": "2",
        "t": "Measurement module",
-       "d": "X3 (867030) or MMX (867036). Takes the measurements. Ordered separately.",
+       "d": "X3 (867030) or MMX (867036). Takes the measurements.",
        "no": "",
        "img": "img/867036.jpg"
       },
       {
        "k": "3",
        "t": "Accessories",
-       "d": "Sensors, leads, cuffs. They touch the patient. Ordered separately.",
+       "d": "Sensors, leads, cuffs. They touch the patient.",
        "no": "",
        "img": "img/989803144371.jpg"
       }
@@ -468,82 +439,70 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Screen on the order but no X3 or MMX? Ask: does the hospital already have a module? The MX100 is different: its measurements are built in."
+       "t": "This is why you often see three kinds of codes for one bed. The MX100 is different: its measurements are built in."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: build a working set",
+    "title": "Your turn: screen, module or accessory?",
     "rounds": [
      {
-      "q": "Step 1. The hospital wants a 19 inch high-acuity screen. Pick it.",
+      "q": "866471 IntelliVue MX750",
       "o": [
-       "867036 MMX",
-       "866471 MX750",
-       "866062 MX450"
-      ],
-      "a": 1,
-      "why": "MX750 is the 19 inch screen.",
-      "hint": "MX450 is 12 inch. MMX is not a screen.",
-      "img": null
-     },
-     {
-      "q": "Step 2. Now add something that measures.",
-      "o": [
-       "866470 MX850",
-       "866468 FMX-4 rack",
-       "867036 MMX"
-      ],
-      "a": 2,
-      "why": "The MMX takes the measurements.",
-      "hint": "You need a measurement module, not another screen or a rack.",
-      "img": null
-     },
-     {
-      "q": "Step 3. Now add something that touches the patient.",
-      "o": [
-       "989803144371 SpO2 sensor",
-       "J35 Wi-Fi",
-       "E24 battery"
+       "Screen",
+       "Measurement module",
+       "Accessory"
       ],
       "a": 0,
-      "why": "The sensor goes on the patient. The set is complete.",
-      "hint": "Which one goes on a finger?",
-      "img": null
+      "why": "It shows the numbers and waves.",
+      "hint": "It is a 19 inch monitor.",
+      "img": "img/866471.jpg"
      },
      {
-      "q": "Which product needs no separate module?",
+      "q": "867036 IntelliVue MMX",
       "o": [
-       "MX850",
-       "MX550",
-       "MX100"
+       "Screen",
+       "Measurement module",
+       "Accessory"
+      ],
+      "a": 1,
+      "why": "It takes the measurements.",
+      "hint": "It plugs into the monitor.",
+      "img": "img/867036.jpg"
+     },
+     {
+      "q": "989803144371 SpO2 sensor",
+      "o": [
+       "Screen",
+       "Measurement module",
+       "Accessory"
       ],
       "a": 2,
-      "why": "MX100 has its measurements built in.",
-      "hint": "Think of the compact transport monitor.",
-      "img": null
+      "why": "It touches the patient.",
+      "hint": "It goes on a finger.",
+      "img": "img/989803144371.jpg"
      }
     ]
    },
    "captions": [
     "The screen does not measure by itself. A working set has three parts.",
     "One. The screen: MX450, MX500, MX550, MX750 or MX850. It shows the numbers and the waves.",
-    "Two. The measurement module: X3 or MMX. It takes the measurements, and it is ordered separately.",
-    "Three. The accessories: sensors, leads and cuffs. They touch the patient, and they are ordered separately too.",
-    "If the order has a screen but no X3 or MMX, ask: does the hospital already have a module? The MX100 is different. Its measurements are built in."
+    "Two. The measurement module: X3 or MMX. It takes the measurements.",
+    "Three. The accessories: sensors, leads and cuffs. They touch the patient.",
+    "This is why you often see three kinds of codes for one bed. The MX100 is different. Its measurements are built in."
    ],
    "cues": [
     0.6,
     6.35,
     19.92,
-    29.14,
-    38.62
+    27.49,
+    34.75
    ],
-   "dur": 51.6,
-   "audio": "audio/s06.mp3",
-   "bytes": 361918,
-   "total": 361918
+   "dur": 44.31,
+   "audio": "audio/s05.mp3",
+   "bytes": 310901,
+   "total": 310901
   },
   {
    "sec": 2,
@@ -601,11 +560,11 @@ window.MODULE = {
        "k": "E",
        "t": "Hardware",
        "d": "Mounts, batteries, handle, recorder. Example: E24 extra battery.",
-       "no": "E20 trap: on MX750 / MX850 it is the module mount on the FMX-4 rack. On X3 / MMX it is a fixed clamp mount.",
+       "no": "E20 has two meanings. MX750 / MX850: module mount on the FMX-4 rack. X3 / MMX: fixed clamp mount.",
        "img": "",
        "clip": [
         260241,
-        382068
+        388285
        ]
       },
       {
@@ -615,8 +574,8 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        382068,
-        445563
+        388285,
+        451780
        ]
       },
       {
@@ -626,8 +585,8 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        445563,
-        492967
+        451780,
+        499184
        ]
       },
       {
@@ -637,8 +596,8 @@ window.MODULE = {
        "no": "It is not a transducer.",
        "img": "",
        "clip": [
-        492967,
-        558656
+        499184,
+        564873
        ]
       },
       {
@@ -648,19 +607,19 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        558656,
-        615751
+        564873,
+        621968
        ]
       },
       {
        "k": "R",
        "t": "Masimo rainbow",
-       "d": "Extra blood readings. Always needs SP5.",
-       "no": "Does not work with SP1 or SP6.",
+       "d": "Extra blood readings, with Masimo sensors.",
+       "no": "",
        "img": "",
        "clip": [
-        615751,
-        666446
+        621968,
+        663520
        ]
       },
       {
@@ -670,8 +629,8 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        666446,
-        713118
+        663520,
+        710192
        ]
       },
       {
@@ -681,13 +640,66 @@ window.MODULE = {
        "no": "",
        "img": "",
        "clip": [
-        713118,
-        762167
+        710192,
+        759241
        ]
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: the first letter",
+    "rounds": [
+     {
+      "q": "A code starts with J. What is it about?",
+      "o": [
+       "How the monitor connects",
+       "How many waves it shows",
+       "Which hospital area it is for"
+      ],
+      "a": 0,
+      "why": "J = interfaces, like Wi-Fi.",
+      "hint": "J35 is Wi-Fi.",
+      "img": null
+     },
+     {
+      "q": "A code starts with E. What is it?",
+      "o": [
+       "Software",
+       "Hardware you can hold",
+       "A blood reading"
+      ],
+      "a": 1,
+      "why": "E = mounts, batteries, handle, recorder.",
+      "hint": "E24 is an extra battery.",
+      "img": null
+     },
+     {
+      "q": "A code starts with H. What is it about?",
+      "o": [
+       "Hardware",
+       "Care area software",
+       "Batteries"
+      ],
+      "a": 1,
+      "why": "H = ward, ICU, neonatal, operating room, cardiac, transport.",
+      "hint": "H12 is for the ICU.",
+      "img": null
+     },
+     {
+      "q": "A code starts with SP. What is it about?",
+      "o": [
+       "Sepsis",
+       "Screen size",
+       "SpO2 technology"
+      ],
+      "a": 2,
+      "why": "SP = Philips, Masimo or Nellcor SpO2.",
+      "hint": "SP1 is Philips FAST.",
+      "img": null
+     }
+    ]
+   },
    "captions": [
     "You do not need to memorise every code. The first letter tells you the family. Press each letter."
    ],
@@ -695,9 +707,9 @@ window.MODULE = {
     0.6
    ],
    "dur": 8.3,
-   "audio": "audio/s07.mp3",
+   "audio": "audio/s06.mp3",
    "bytes": 58741,
-   "total": 762167
+   "total": 759241
   },
   {
    "sec": 2,
@@ -708,170 +720,150 @@ window.MODULE = {
      "head": [
       "Code",
       "What it is for",
-      "Sold with",
-      "Not for"
+      "Where you see it"
      ],
      "items": [
       {
        "cells": [
         "H02",
-        "General Care: wards, step-down",
-        "MX450, MX500, MX550, MX750",
-        "MX850, MX100, X3, MMX"
+        "General Care",
+        "Wards, step-down"
        ]
       },
       {
        "cells": [
         "H1M",
         "Mid-acuity care",
-        "MX750 only",
-        "All others"
+        "On the MX750"
        ]
       },
       {
        "cells": [
         "H12",
-        "Intensive Care (ICU)",
-        "MX450 to MX850",
-        "MX100, X3, MMX"
+        "Intensive Care",
+        "ICU"
        ]
       },
       {
        "cells": [
         "H22",
-        "Neonatal Care (NICU)",
-        "MX450 to MX850",
-        "MX100, X3, MMX"
+        "Neonatal Care",
+        "NICU, newborns"
        ]
       },
       {
        "cells": [
         "H32",
-        "Anesthesia (operating room)",
-        "MX450 to MX850",
-        "MX100, X3, MMX"
+        "Anesthesia",
+        "Operating room"
        ]
       },
       {
        "cells": [
         "H42",
-        "Cardiac Care (CCU)",
-        "MX450 to MX850",
-        "MX100, X3, MMX"
+        "Cardiac Care",
+        "CCU, heart patients"
        ]
       },
       {
        "cells": [
         "H72",
         "Critical Care Transport",
-        "X3 only, and required there",
-        "All MX monitors and MMX"
+        "X3, when a patient is moved"
        ]
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: which H code?",
+    "title": "Your turn: what is this H code for?",
     "rounds": [
      {
-      "q": "NICU, MX550",
+      "q": "H22",
       "o": [
-       "H12",
-       "H22",
-       "H42"
+       "Intensive care",
+       "Newborns",
+       "Operating room"
       ],
       "a": 1,
       "why": "H22 = Neonatal Care.",
-      "hint": "NICU is for newborns.",
+      "hint": "Think NICU.",
       "img": null
      },
      {
-      "q": "Operating room, MX850",
+      "q": "H32",
       "o": [
-       "H32",
-       "H02",
-       "H72"
+       "Operating room",
+       "General ward",
+       "Heart patients"
       ],
       "a": 0,
       "why": "H32 = Anesthesia.",
-      "hint": "Anesthesia happens in the operating room.",
+      "hint": "Anesthesia happens there.",
       "img": null
      },
      {
-      "q": "X3 for moving ICU patients",
+      "q": "H02",
       "o": [
-       "H12",
-       "H1M",
-       "H72"
+       "Newborns",
+       "Patient transport",
+       "General ward"
       ],
       "a": 2,
-      "why": "H72 is the only H code for the X3.",
-      "hint": "H12 is not sold with the X3.",
+      "why": "H02 = General Care.",
+      "hint": "The most basic area.",
       "img": null
      },
      {
-      "q": "Cardiac care unit, MX750",
+      "q": "H42",
       "o": [
-       "H42",
-       "H22",
-       "H32"
+       "Heart patients",
+       "Newborns",
+       "Operating room"
       ],
       "a": 0,
       "why": "H42 = Cardiac Care.",
-      "hint": "Not newborns, not the operating room.",
+      "hint": "CCU.",
       "img": null
      },
      {
-      "q": "General ward, MX450",
+      "q": "H72",
       "o": [
-       "H1M",
-       "H02",
-       "H72"
+       "General ward",
+       "Moving critical patients",
+       "Operating room"
       ],
       "a": 1,
-      "why": "H02 = General Care.",
-      "hint": "H1M goes only with the MX750.",
-      "img": null
-     },
-     {
-      "q": "Mid-acuity care. Which monitor can take H1M?",
-      "o": [
-       "MX450",
-       "MX850",
-       "MX750"
-      ],
-      "a": 2,
-      "why": "H1M is sold with the MX750 only.",
-      "hint": "Only one monitor takes it.",
+      "why": "H72 = Critical Care Transport, on the X3.",
+      "hint": "The X3 travels.",
       "img": null
      }
     ]
    },
    "captions": [
-    "H codes tell you the care area. Only one H code per monitor.",
-    "H02 is General Care, for wards and step-down. It is not sold with the MX850.",
-    "H1M is mid-acuity care. It belongs to the MX750 only.",
+    "H codes tell you the care area. This is the hospital area the software is made for.",
+    "H02 is General Care, for wards and step-down.",
+    "H1M is mid-acuity care. You see it on the MX750.",
     "H12 is Intensive Care.",
     "H22 is Neonatal Care, for newborns.",
     "H32 is Anesthesia, for the operating room.",
-    "H42 is Cardiac Care.",
-    "H72 is Critical Care Transport. It belongs to the X3 only, and every X3 needs it."
+    "H42 is Cardiac Care, for heart patients.",
+    "H72 is Critical Care Transport. You see it on the X3, when a patient is moved."
    ],
    "cues": [
     0.6,
-    6.45,
-    14.61,
-    21.18,
-    24.47,
-    28.95,
-    33.7,
-    37.13
+    7.58,
+    12.66,
+    18.79,
+    22.08,
+    26.56,
+    31.32,
+    36.02
    ],
-   "dur": 45.7,
-   "audio": "audio/s08.mp3",
-   "bytes": 320592,
-   "total": 320592
+   "dur": 43.95,
+   "audio": "audio/s07.mp3",
+   "bytes": 308341,
+   "total": 308341
   },
   {
    "sec": 2,
@@ -880,44 +872,50 @@ window.MODULE = {
     {
      "type": "table",
      "head": [
-      "Monitor",
-      "A codes it can take"
+      "Code",
+      "What it means"
      ],
      "items": [
       {
        "cells": [
-        "MX100 and X3",
-        "A03, A04, A05"
+        "A03",
+        "Up to 3 live waves"
        ]
       },
       {
        "cells": [
-        "MX450",
-        "A04, A06"
+        "A04",
+        "Up to 4 live waves"
        ]
       },
       {
        "cells": [
-        "MX500 and MX550",
-        "A04, A06, A08"
+        "A05",
+        "Up to 5 live waves"
        ]
       },
       {
        "cells": [
-        "MX750",
-        "A06, A08, A12. A04 only with H1M"
+        "A06",
+        "Up to 6 live waves"
        ]
       },
       {
        "cells": [
-        "MX850",
-        "A12, A16"
+        "A08",
+        "Up to 8 live waves"
        ]
       },
       {
        "cells": [
-        "MMX",
-        "None"
+        "A12",
+        "Up to 12 live waves"
+       ]
+      },
+      {
+       "cells": [
+        "A16",
+        "Up to 16 live waves"
        ]
       }
      ]
@@ -926,106 +924,77 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "A08 = up to 8 live waves on the screen. It is not a measurement. More waves does not add ECG, SpO2 or pressure."
+       "t": "A wave is one moving line on the screen. The A code is not a measurement, and not the screen size in inches."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: tick every A code that fits",
+    "title": "Your turn: what does it mean?",
     "rounds": [
      {
-      "q": "MX850",
+      "q": "A06",
       "o": [
-       "A06",
-       "A08",
-       "A12",
-       "A16"
+       "6 inch screen",
+       "Up to 6 live waves",
+       "6 patients"
       ],
-      "a": [
-       2,
-       3
-      ],
-      "why": "The biggest screen: 12 or 16 waves.",
-      "hint": "The MX850 starts at 12 waves.",
+      "a": 1,
+      "why": "The number is the waves.",
+      "hint": "A = waves.",
       "img": null
      },
      {
-      "q": "MX450",
+      "q": "A16",
       "o": [
-       "A03",
-       "A04",
-       "A06",
-       "A08"
+       "Up to 16 live waves",
+       "16 sensors",
+       "16 inch screen"
       ],
-      "a": [
-       1,
-       2
-      ],
-      "why": "MX450: 4 or 6 waves.",
-      "hint": "MX450 takes two codes, 6 is the highest.",
+      "a": 0,
+      "why": "The number is the waves.",
+      "hint": "A = waves.",
       "img": null
      },
      {
-      "q": "X3",
+      "q": "A12 is on the order. Does it add ECG or SpO2?",
       "o": [
-       "A03",
-       "A04",
-       "A05",
-       "A12"
+       "Yes, 12 measurements",
+       "No, it is only how many waves the screen can show"
       ],
-      "a": [
-       0,
-       1,
-       2
-      ],
-      "why": "X3: 3, 4 or 5 waves.",
-      "hint": "Small screen, small numbers. Three codes fit.",
-      "img": null
-     },
-     {
-      "q": "MX750 with H12 (Intensive Care)",
-      "o": [
-       "A04",
-       "A06",
-       "A08",
-       "A12"
-      ],
-      "a": [
-       1,
-       2,
-       3
-      ],
-      "why": "A04 is out: on the MX750 it goes only with H1M.",
-      "hint": "Watch the A04 trap.",
+      "a": 1,
+      "why": "An A code is not a measurement.",
+      "hint": "Read the note on the slide.",
       "img": null
      }
     ]
    },
    "captions": [
     "In an A code, the number is the number of waves on the screen.",
-    "The MX100 and X3 take A03, A04 or A05.",
-    "The MX450 takes A04 or A06.",
-    "The MX500 and MX550 take A04, A06 or A08.",
-    "The MX750 takes A06, A08 or A12. The trap: A04 goes only with H1M.",
-    "The MX850 takes A12 or A16.",
-    "The MMX has no A code.",
-    "Remember, A08 means up to eight live waves on the screen. It is not a measurement."
+    "A03 means up to three live waves.",
+    "A04, up to four.",
+    "A05, up to five.",
+    "A06, up to six.",
+    "A08, up to eight.",
+    "A12, up to twelve.",
+    "And A16, up to sixteen live waves.",
+    "A wave is one moving line on the screen. The A code is not a measurement, and not the screen size."
    ],
    "cues": [
     0.6,
     5.53,
-    12.19,
-    16.79,
-    23.69,
-    33.44,
-    37.76,
-    40.87
+    9.71,
+    12.74,
+    16.07,
+    19.3,
+    22.29,
+    24.99,
+    29.33
    ],
-   "dur": 48.06,
-   "audio": "audio/s09.mp3",
-   "bytes": 337049,
-   "total": 337049
+   "dur": 37.33,
+   "audio": "audio/s08.mp3",
+   "bytes": 262078,
+   "total": 262078
   },
   {
    "sec": 2,
@@ -1037,22 +1006,22 @@ window.MODULE = {
       {
        "k": "SP1",
        "t": "Philips FAST",
-       "d": "The default. Needed for B02, B03 and B27.",
-       "no": "Not for R codes",
+       "d": "Philips SpO2 technology. The default.",
+       "no": "",
        "img": "img/989803144371.jpg"
       },
       {
        "k": "SP5",
        "t": "Masimo rainbow SET",
-       "d": "Needed for every R code. Cable and sensors ordered separately.",
-       "no": "Not with B02, B03 or B27",
+       "d": "For hospitals using Masimo sensors.",
+       "no": "",
        "img": "img/989803186471.jpg"
       },
       {
        "k": "SP6",
        "t": "Nellcor OxiMax",
-       "d": "For hospitals using Nellcor sensors. Adapter cable included.",
-       "no": "Not with B02, B03 or B27",
+       "d": "For hospitals using Nellcor sensors.",
+       "no": "",
        "img": "img/989803136591.jpg"
       }
      ]
@@ -1061,20 +1030,20 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Pick exactly one on X3, MMX and MX100. Ask the hospital which sensor brand they use now."
+       "t": "SpO2 = oxygen level in the blood, usually measured with a finger sensor. R codes, like R12, are extra blood readings from Masimo."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: brand to SP code",
+    "title": "Your turn: which brand is it?",
     "rounds": [
      {
-      "q": "Hospital uses Nellcor sensors",
+      "q": "SP6",
       "o": [
-       "SP1",
-       "SP5",
-       "SP6"
+       "Philips FAST",
+       "Masimo rainbow",
+       "Nellcor OxiMax"
       ],
       "a": 2,
       "why": "SP6 = Nellcor OxiMax.",
@@ -1082,60 +1051,49 @@ window.MODULE = {
       "img": null
      },
      {
-      "q": "Hospital uses Masimo rainbow",
+      "q": "SP1",
       "o": [
-       "SP1",
-       "SP5",
-       "SP6"
+       "Philips FAST",
+       "Masimo rainbow",
+       "Nellcor OxiMax"
+      ],
+      "a": 0,
+      "why": "SP1 = Philips FAST, the default.",
+      "hint": "It is the default.",
+      "img": null
+     },
+     {
+      "q": "SP5",
+      "o": [
+       "Philips FAST",
+       "Masimo rainbow",
+       "Nellcor OxiMax"
       ],
       "a": 1,
       "why": "SP5 = Masimo rainbow SET.",
       "hint": "SP6 is Nellcor.",
       "img": null
-     },
-     {
-      "q": "Order: X3 with SP6. Customer now wants B03 (CO2 ready). Can you add it?",
-      "o": [
-       "Yes, add B03",
-       "No, B03 needs SP1"
-      ],
-      "a": 1,
-      "why": "B03 works with SP1 only. Stop and ask the product specialist.",
-      "hint": "Look at the red line under SP6.",
-      "img": null
-     },
-     {
-      "q": "Order has R12 (Masimo bundle). Which SP code must be there?",
-      "o": [
-       "SP1",
-       "SP5",
-       "SP6"
-      ],
-      "a": 1,
-      "why": "Every R code needs SP5.",
-      "hint": "R is Masimo rainbow.",
-      "img": null
      }
     ]
    },
    "captions": [
-    "SP codes choose the SpO2 technology. Match it to the sensor brand the hospital uses.",
-    "SP1 is Philips FAST. It is the default, and it is needed for B02, B03 and B27. It is not for R codes.",
-    "SP5 is Masimo rainbow. Every R code needs it. Cable and sensors are ordered separately. It does not go with B02, B03 or B27.",
-    "SP6 is Nellcor OxiMax. The adapter cable is included. It also does not go with B02, B03 or B27.",
-    "Pick exactly one on X3, MMX and MX100. Ask the hospital which sensor brand they use now."
+    "SP codes tell you the SpO2 technology. In simple words, the sensor brand.",
+    "SP1 is Philips FAST. It is the default.",
+    "SP5 is Masimo rainbow, for hospitals using Masimo sensors.",
+    "SP6 is Nellcor OxiMax, for hospitals using Nellcor sensors.",
+    "SpO2 is the oxygen level in the blood, usually measured with a finger sensor. R codes, like R12, are extra blood readings from Masimo."
    ],
    "cues": [
     0.6,
-    8.8,
-    21.01,
-    34.95,
-    46.99
+    8.32,
+    13.33,
+    19.66,
+    25.64
    ],
-   "dur": 56.31,
-   "audio": "audio/s10.mp3",
-   "bytes": 394832,
-   "total": 394832
+   "dur": 37.99,
+   "audio": "audio/s09.mp3",
+   "bytes": 266649,
+   "total": 266649
   },
   {
    "sec": 2,
@@ -1194,7 +1152,7 @@ window.MODULE = {
        "k": "B27",
        "t": "MX100 with CO2",
        "d": "B26 plus CO2. For the MX100.",
-       "no": "SP1 only. No SP5, SP6 or R codes.",
+       "no": "",
        "img": "",
        "m": [
         0,
@@ -1206,28 +1164,28 @@ window.MODULE = {
        ],
        "clip": [
         192131,
-        232952
+        215032
        ]
       },
       {
        "k": "B02",
        "t": "Dual SpO2",
        "d": "Two SpO2 sensors at once. For X3 and MMX.",
-       "no": "SP1 only. Not with B03.",
+       "no": "",
        "img": "",
        "m": [
         3
        ],
        "clip": [
-        232952,
-        306687
+        215032,
+        260607
        ]
       },
       {
        "k": "B03",
        "t": "CO2 ready",
-       "d": "CO2 on X3 and MMX. Sensor ordered separately. Brings B06 automatically.",
-       "no": "SP1 only. Not with B02.",
+       "d": "CO2 on X3 and MMX. Comes together with B06.",
+       "no": "",
        "img": "",
        "m": [
         6,
@@ -1235,30 +1193,30 @@ window.MODULE = {
         5
        ],
        "clip": [
-        306687,
-        399439
+        260607,
+        329954
        ]
       },
       {
        "k": "B06",
        "t": "Pressure and temperature",
        "d": "2 invasive pressures and temperature. For X3, MMX and extensions.",
-       "no": "Needs a dual pressure cable or adapter.",
+       "no": "",
        "img": "",
        "m": [
         4,
         5
        ],
        "clip": [
-        399439,
-        455803
+        329954,
+        363095
        ]
       },
       {
        "k": "B05",
        "t": "Extension: plus cardiac output",
-       "d": "B06 plus cardiac output. Extensions only.",
-       "no": "Not with E60.",
+       "d": "B06 plus cardiac output. On the extensions.",
+       "no": "",
        "img": "",
        "m": [
         4,
@@ -1266,15 +1224,15 @@ window.MODULE = {
         7
        ],
        "clip": [
-        455803,
-        512715
+        363095,
+        412144
        ]
       },
       {
        "k": "B10",
        "t": "Extension: plus PiCCO",
-       "d": "B06 plus PiCCO and cardiac output. Extensions only.",
-       "no": "Not with E60.",
+       "d": "B06 plus PiCCO and cardiac output. On the extensions.",
+       "no": "",
        "img": "",
        "m": [
         4,
@@ -1283,13 +1241,66 @@ window.MODULE = {
         8
        ],
        "clip": [
-        512715,
-        572919
+        412144,
+        465216
        ]
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: what does it measure?",
+    "rounds": [
+     {
+      "q": "B20 on the MX100",
+      "o": [
+       "ECG, NBP and SpO2",
+       "CO2 only",
+       "Cardiac output"
+      ],
+      "a": 0,
+      "why": "B20 = the basic bundle.",
+      "hint": "It is the basic bundle.",
+      "img": null
+     },
+     {
+      "q": "B03 on the X3",
+      "o": [
+       "A second SpO2 sensor",
+       "CO2",
+       "Brain waves"
+      ],
+      "a": 1,
+      "why": "B03 = CO2 ready.",
+      "hint": "CO2 ready.",
+      "img": null
+     },
+     {
+      "q": "B02 on the X3",
+      "o": [
+       "Two SpO2 sensors at once",
+       "Two monitors",
+       "Two arm cuffs"
+      ],
+      "a": 0,
+      "why": "B02 = dual SpO2.",
+      "hint": "Dual SpO2.",
+      "img": null
+     },
+     {
+      "q": "B06",
+      "o": [
+       "ECG and SpO2",
+       "Screen size",
+       "2 invasive pressures and temperature"
+      ],
+      "a": 2,
+      "why": "B06 = pressure and temperature.",
+      "hint": "Pressure and ...",
+      "img": null
+     }
+    ]
+   },
    "captions": [
     "B codes are what the device can measure. Press each code and see which measurements light up."
    ],
@@ -1297,13 +1308,13 @@ window.MODULE = {
     0.6
    ],
    "dur": 8.04,
-   "audio": "audio/s11.mp3",
+   "audio": "audio/s10.mp3",
    "bytes": 56912,
-   "total": 572919
+   "total": 465216
   },
   {
    "sec": 2,
-   "title": "Extensions: add what the module lacks",
+   "title": "Extensions: extra measurements",
    "blocks": [
     {
      "type": "cards",
@@ -1311,22 +1322,22 @@ window.MODULE = {
       {
        "k": "867040",
        "t": "Capnography Extension",
-       "d": "Adds CO2. Must include N00.",
+       "d": "Adds CO2: what the patient breathes out.",
        "no": "",
        "img": "img/867040.jpg"
       },
       {
        "k": "867039",
        "t": "Hemodynamic Extension",
-       "d": "Adds pressure, temperature, cardiac output. One B code must be ordered.",
+       "d": "Adds pressure, temperature, cardiac output.",
        "no": "Does not add CO2",
        "img": "img/867039.jpg"
       },
       {
        "k": "867041",
        "t": "Microstream Extension",
-       "d": "Adds Microstream CO2. With E60 it can go outside the hospital.",
-       "no": "E60 not with B05 or B10",
+       "d": "Adds Microstream CO2. With E60 it can be used outside the hospital.",
+       "no": "",
        "img": "img/867041.jpg"
       }
      ]
@@ -1335,69 +1346,70 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "On all three: B05, B06 or B10, pick one. K14 (Dual IBP Adapter) only when one of these B codes is on the order."
+       "t": "Capnography = measuring CO2 in the breath. Hemodynamic = blood pressure and blood flow."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: which extension?",
+    "title": "Your turn: what does it add?",
     "rounds": [
      {
-      "q": "Customer wants CO2 only, not Microstream",
+      "q": "867040",
       "o": [
-       "867039 Hemodynamic",
-       "867040 + N00",
-       "867041 + E60"
-      ],
-      "a": 1,
-      "why": "Capnography Extension with N00.",
-      "hint": "One of these does not add CO2 at all.",
-      "img": null
-     },
-     {
-      "q": "Customer wants cardiac output, no CO2",
-      "o": [
-       "867039 + B05",
-       "867040 + N00",
-       "867041"
+       "CO2",
+       "Wi-Fi",
+       "A bigger screen"
       ],
       "a": 0,
-      "why": "Hemodynamic Extension with one B code.",
-      "hint": "Hemodynamic = pressure and blood flow.",
-      "img": null
+      "why": "Capnography Extension = CO2.",
+      "hint": "Capnography.",
+      "img": "img/867040.jpg"
      },
      {
-      "q": "Order: 867041 + E60 + B10. OK or stop?",
+      "q": "867039",
       "o": [
-       "OK",
-       "Stop"
+       "CO2",
+       "Pressure, temperature, cardiac output",
+       "A printer"
       ],
       "a": 1,
-      "why": "E60 cannot go with B05 or B10.",
-      "hint": "Read the red line under 867041.",
-      "img": null
+      "why": "Hemodynamic Extension.",
+      "hint": "Hemodynamic = pressure and blood flow.",
+      "img": "img/867039.jpg"
+     },
+     {
+      "q": "867041",
+      "o": [
+       "Temperature",
+       "An extra battery",
+       "Microstream CO2"
+      ],
+      "a": 2,
+      "why": "Microstream Extension.",
+      "hint": "The name helps you.",
+      "img": "img/867041.jpg"
      }
     ]
    },
    "captions": [
-    "An extension is a side unit. It adds a measurement to the X3 or MX100.",
-    "Eight six seven, zero four zero. The Capnography Extension adds CO2. N00 must be on the order.",
+    "An extension is a side unit. It adds extra measurements to the X3 or MX100.",
+    "Eight six seven, zero four zero. The Capnography Extension adds CO2: what the patient breathes out.",
     "Eight six seven, zero three nine. The Hemodynamic Extension adds pressure, temperature and cardiac output. It does not add CO2.",
-    "Eight six seven, zero four one. The Microstream Extension adds Microstream CO2. With E60 it can go outside the hospital, but then no B05 or B10.",
-    "On all three, choose only one of B05, B06 or B10. And K14 goes on only when one of these B codes is there."
+    "Eight six seven, zero four one. The Microstream Extension adds Microstream CO2. With E60 it can be used outside the hospital.",
+    "Capnography = measuring CO2 in the breath. Hemodynamic = blood pressure and blood flow."
    ],
    "cues": [
     0.6,
-    7.73,
-    17.47,
-    29.21,
-    42.68
+    8.22,
+    17.16,
+    28.9,
+    40.43
    ],
-   "dur": 54.19,
-   "audio": "audio/s12.mp3",
-   "bytes": 380021,
-   "total": 380021
+   "dur": 49.05,
+   "audio": "audio/s11.mp3",
+   "bytes": 343998,
+   "total": 343998
   },
   {
    "sec": 2,
@@ -1414,8 +1426,8 @@ window.MODULE = {
        "no": "",
        "img": "img/862112_A01.jpg",
        "clip": [
-        134444,
-        174533
+        128409,
+        168498
        ]
       },
       {
@@ -1425,8 +1437,8 @@ window.MODULE = {
        "no": "It is not for the arm cuff.",
        "img": "img/862277.jpg",
        "clip": [
-        174533,
-        211148
+        168498,
+        205113
        ]
       },
       {
@@ -1436,8 +1448,8 @@ window.MODULE = {
        "no": "",
        "img": "img/862279.jpg",
        "clip": [
-        211148,
-        254895
+        205113,
+        248860
        ]
       },
       {
@@ -1447,8 +1459,8 @@ window.MODULE = {
        "no": "",
        "img": "img/866078.jpg",
        "clip": [
-        254895,
-        284379
+        248860,
+        278344
        ]
       },
       {
@@ -1458,8 +1470,8 @@ window.MODULE = {
        "no": "",
        "img": "img/866421_B01.jpg",
        "clip": [
-        284379,
-        328674
+        278344,
+        322639
        ]
       },
       {
@@ -1469,8 +1481,8 @@ window.MODULE = {
        "no": "",
        "img": "img/865383_K01.jpg",
        "clip": [
-        328674,
-        378821
+        322639,
+        372786
        ]
       },
       {
@@ -1480,8 +1492,8 @@ window.MODULE = {
        "no": "",
        "img": "img/866173.jpg",
        "clip": [
-        378821,
-        415436
+        372786,
+        409401
        ]
       },
       {
@@ -1491,8 +1503,8 @@ window.MODULE = {
        "no": "It does not measure anything.",
        "img": "",
        "clip": [
-        415436,
-        462108
+        409401,
+        456073
        ]
       }
      ]
@@ -1501,23 +1513,76 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Not listed for MX100, MX450, X3 or MMX."
+       "t": "One module, one job. The name of the module tells you the job."
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: what is this module for?",
+    "rounds": [
+     {
+      "q": "862277",
+      "o": [
+       "Arm cuff pressure",
+       "Invasive blood pressure",
+       "Printing"
+      ],
+      "a": 1,
+      "why": "It measures pressure inside the blood vessel, not with the arm cuff.",
+      "hint": "It is not for the arm cuff.",
+      "img": "img/862277.jpg"
+     },
+     {
+      "q": "866078 EEG module",
+      "o": [
+       "Brain waves",
+       "Anesthesia gas",
+       "SpO2"
+      ],
+      "a": 0,
+      "why": "EEG = brain waves.",
+      "hint": "E for the head.",
+      "img": "img/866078.jpg"
+     },
+     {
+      "q": "866173 G7m module",
+      "o": [
+       "Cardiac output",
+       "Temperature",
+       "Anesthesia gas"
+      ],
+      "a": 2,
+      "why": "G7m measures anesthesia gas.",
+      "hint": "G for gas.",
+      "img": "img/866173.jpg"
+     },
+     {
+      "q": "866336 recorder module",
+      "o": [
+       "Measures ECG",
+       "Prints on paper",
+       "Records voice"
+      ],
+      "a": 1,
+      "why": "It prints. It does not measure anything.",
+      "hint": "Thermal array recorder.",
+      "img": null
+     }
+    ]
+   },
    "captions": [
     "Plug-in modules do one job each. They go in the FMX-4 rack, or in the slots of the MX500 and MX550. Press each one.",
-    "Not listed for MX100, MX450, X3 or MMX."
+    "One module, one job. The name of the module tells you the job."
    ],
    "cues": [
     0.6,
     12.17
    ],
-   "dur": 19.12,
-   "audio": "audio/s13.mp3",
-   "bytes": 134444,
-   "total": 462108
+   "dur": 18.25,
+   "audio": "audio/s12.mp3",
+   "bytes": 128409,
+   "total": 456073
   },
   {
    "sec": 2,
@@ -1540,7 +1605,7 @@ window.MODULE = {
       {
        "cells": [
         "J13",
-        "Serial port: ventilators, pumps. Max 3, or 2 with J30"
+        "Serial port: ventilators, pumps"
        ]
       },
       {
@@ -1558,7 +1623,7 @@ window.MODULE = {
       {
        "cells": [
         "J23",
-        "Port for the Remote Alarm Device (866406, separate)"
+        "Port for the Remote Alarm Device (866406)"
        ]
       },
       {
@@ -1598,7 +1663,7 @@ window.MODULE = {
       {
        "cells": [
         "E22",
-        "Quick release mount. MX450, MX500, MX550"
+        "Quick release mount"
        ]
       },
       {
@@ -1610,25 +1675,25 @@ window.MODULE = {
       {
        "cells": [
         "E29",
-        "Quick claw mount. X3, MX100, MMX"
+        "Quick claw mount"
        ]
       },
       {
        "cells": [
         "E05",
-        "Built-in recorder. MX450 only"
+        "Built-in recorder (prints on paper)"
        ]
       },
       {
        "cells": [
         "E31",
-        "Carrying handle. X3 only"
+        "Carrying handle"
        ]
       },
       {
        "cells": [
         "E60",
-        "Out-of-hospital use. MX100, 867041"
+        "Out-of-hospital use"
        ]
       }
      ]
@@ -1637,83 +1702,84 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "J23, J25, J32 and J40 are listed for MX450, MX500 and MX550 only. Do not add them to MX750 or MX850."
+       "t": "Easy way to remember: J = joins the monitor to something. E = equipment you can hold."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: customer asks, you pick",
+    "title": "Your turn: what is it for?",
     "rounds": [
      {
-      "q": "“Link monitor alarms to our nurse call.”",
+      "q": "J30",
       "o": [
-       "J30",
-       "J35",
-       "E05"
+       "Nurse call",
+       "Wi-Fi",
+       "USB"
       ],
       "a": 0,
-      "why": "J30 = flexible nurse call.",
+      "why": "J30 = nurse call.",
       "hint": "J35 is Wi-Fi.",
       "img": null
      },
      {
-      "q": "“One spare battery please.”",
+      "q": "E24",
       "o": [
-       "E21",
-       "E24",
-       "J25"
+       "Bed hanger",
+       "One extra battery",
+       "Printer"
       ],
       "a": 1,
       "why": "E24 = one extra battery.",
-      "hint": "Hardware starts with E.",
+      "hint": "It gives power.",
       "img": null
      },
      {
-      "q": "“Connect without a cable.”",
+      "q": "J35",
       "o": [
-       "J15",
-       "J25",
-       "J35"
+       "Second display",
+       "USB",
+       "Wi-Fi"
       ],
       "a": 2,
       "why": "J35 = Wi-Fi.",
-      "hint": "J15 is a second display.",
+      "hint": "No cable.",
       "img": null
      },
      {
-      "q": "“Hang it on the bed.”",
+      "q": "E21",
       "o": [
-       "E21",
-       "E05",
-       "E31"
+       "Bed hanger mount",
+       "Built-in recorder",
+       "Carrying handle"
       ],
       "a": 0,
       "why": "E21 = bed hanger mount.",
-      "hint": "E05 prints, E31 is a handle.",
+      "hint": "It holds the monitor on the bed.",
       "img": null
      },
      {
-      "q": "“Mirror the screen on a second display.”",
+      "q": "J15",
       "o": [
-       "J30",
-       "J15",
-       "J13"
+       "Nurse call",
+       "Second display",
+       "Serial port"
       ],
       "a": 1,
-      "why": "J15 = second display.",
-      "hint": "J13 is a serial port.",
+      "why": "J15 = second display, it mirrors the screen.",
+      "hint": "It mirrors.",
       "img": null
      },
      {
-      "q": "“USB port J25 on our MX750.”",
+      "q": "E31",
       "o": [
-       "OK, add it",
-       "Stop, J25 is not listed for MX750"
+       "Extra battery",
+       "Quick release mount",
+       "Carrying handle"
       ],
-      "a": 1,
-      "why": "J25 is only for MX450, MX500 and MX550.",
-      "hint": "Read the note under the tables.",
+      "a": 2,
+      "why": "E31 = carrying handle.",
+      "hint": "You hold it in your hand.",
       "img": null
      }
     ]
@@ -1721,10 +1787,10 @@ window.MODULE = {
    "captions": [
     "J is how the monitor connects. E is the hardware you can hold.",
     "J35, Wi-Fi.",
-    "J13, serial port for ventilators and pumps. Maximum three, or two with J30.",
+    "J13, serial port for ventilators and pumps.",
     "J15, a second display that mirrors the screen.",
     "J30, nurse call.",
-    "J23, the port for the remote alarm device. The device itself is separate.",
+    "J23, the port for the remote alarm device.",
     "J25, USB.",
     "J32, data from third-party devices.",
     "J40, USB, basic nurse call and serial port in one.",
@@ -1732,86 +1798,73 @@ window.MODULE = {
     "E22, quick release mount.",
     "E24, one extra battery.",
     "E29, quick claw mount.",
-    "E05, built-in recorder, MX450 only.",
-    "E31, carrying handle, X3 only.",
+    "E05, built-in recorder. It prints on paper.",
+    "E31, carrying handle.",
     "E60, out-of-hospital use.",
-    "J23, J25, J32 and J40 are listed for MX450, MX500 and MX550 only. Do not add them to MX750 or MX850."
+    "Easy way to remember: J = joins the monitor to something. E = equipment you can hold."
    ],
    "cues": [
     0.6,
     6.08,
     9.12,
-    17.25,
-    21.94,
-    24.8,
-    31.66,
-    34.95,
-    39.38,
-    45.6,
-    48.91,
-    52.38,
-    56.14,
-    59.51,
-    64.8,
-    69.9,
-    73.56
+    14.22,
+    18.91,
+    21.77,
+    26.53,
+    29.82,
+    34.24,
+    40.47,
+    43.78,
+    47.24,
+    51.0,
+    54.37,
+    59.99,
+    63.17,
+    66.84
    ],
-   "dur": 88.38,
-   "audio": "audio/s14.mp3",
-   "bytes": 619381,
-   "total": 619381
+   "dur": 75.25,
+   "audio": "audio/s13.mp3",
+   "bytes": 527404,
+   "total": 527404
   },
   {
    "sec": 2,
-   "title": "Do not order the same thing twice",
+   "title": "Bundles: one code, several things inside",
    "blocks": [
     {
      "type": "table",
      "head": [
-      "If this is on the order",
-      "This is already inside"
+      "Code",
+      "What it is",
+      "What is inside"
      ],
      "items": [
       {
        "cells": [
-        "U18 on MX450",
-        "C05, C10, C54, M12, P01"
-       ]
-      },
-      {
-       "cells": [
-        "U18 on MX500, MX550",
-        "C05, C10, C54, C60, P02"
-       ]
-      },
-      {
-       "cells": [
-        "U18 on MX750, MX850",
-        "C10, C54, C60, P02"
+        "U18",
+        "Default software package",
+        "Several tools, for example the drug calculator (C05) on MX450, MX500 and MX550"
        ]
       },
       {
        "cells": [
         "P02",
-        "P01"
-       ]
-      },
-      {
-       "cells": [
-        "CP2 on MX750",
-        "CP6"
+        "Full sepsis protocol",
+        "Sepsis screening (P01) is already in it"
        ]
       },
       {
        "cells": [
         "R11",
-        "R01 + R04"
+        "Masimo bundle",
+        "Extra blood readings: R01 and R04"
        ]
       },
       {
        "cells": [
         "R12",
-        "R01 + R02 + R03 + R04"
+        "Bigger Masimo bundle",
+        "More extra blood readings: R01, R02, R03 and R04"
        ]
       }
      ]
@@ -1820,100 +1873,72 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Some codes bring another code automatically: B03 or K14 adds B06 (X3, MMX), E20 adds 866468 (MX750, MX850), SN3 adds 867043. That is normal."
+       "t": "So when you see U18, P02, R11 or R12, think: package. One line on the order, several things inside."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: tick the lines that are double",
+    "title": "Your turn: what is this bundle?",
     "rounds": [
      {
-      "q": "MX500 order: which lines are already inside U18?",
+      "q": "U18",
       "o": [
-       "C54",
-       "J35",
-       "C05",
-       "E21"
-      ],
-      "a": [
-       0,
-       2
-      ],
-      "why": "C54 and C05 are inside U18 on the MX500.",
-      "hint": "J is a connection and E is hardware. U18 holds software.",
-      "img": null
-     },
-     {
-      "q": "X3 order with R12: which lines are double?",
-      "o": [
-       "SP5",
-       "R02",
-       "J35",
-       "R04"
-      ],
-      "a": [
-       1,
-       3
-      ],
-      "why": "R12 already holds R01 to R04. SP5 must stay.",
-      "hint": "Do not remove SP5. Every R code needs it.",
-      "img": null
-     },
-     {
-      "q": "MX850 order with P02: which line is double?",
-      "o": [
-       "A12",
-       "P01",
-       "H12",
-       "J30"
-      ],
-      "a": [
-       1
-      ],
-      "why": "P02 already holds P01.",
-      "hint": "Only one line is double.",
-      "img": null
-     },
-     {
-      "q": "X3 order: you add K14 and B06 appears by itself.",
-      "o": [
-       "Mistake, delete B06",
-       "Normal, K14 brings B06"
+       "A battery pack",
+       "Default software package",
+       "A set of cuffs"
       ],
       "a": 1,
-      "why": "K14 only works with B06, so it is added automatically.",
-      "hint": "Some codes bring another code.",
+      "why": "U18 holds several software tools.",
+      "hint": "U = upgrade or default package.",
+      "img": null
+     },
+     {
+      "q": "R12",
+      "o": [
+       "Masimo bundle of extra blood readings",
+       "12 live waves",
+       "12 inch screen"
+      ],
+      "a": 0,
+      "why": "R12 = R01, R02, R03 and R04 together.",
+      "hint": "R is Masimo rainbow.",
+      "img": null
+     },
+     {
+      "q": "P02",
+      "o": [
+       "Two printers",
+       "Two pressure lines",
+       "Full sepsis protocol"
+      ],
+      "a": 2,
+      "why": "P = sepsis protocol. P02 is the full one.",
+      "hint": "P01 is sepsis screening.",
       "img": null
      }
     ]
    },
    "captions": [
-    "Bundles already hold other codes. Do not order the same thing twice.",
-    "U18 on the MX450 already holds C05, C10, C54, M12 and P01.",
-    "On the MX500 and MX550, U18 holds C05, C10, C54, C60 and P02.",
-    "On the MX750 and MX850, it holds C10, C54, C60 and P02. So check the monitor first.",
-    "P02 already holds P01.",
-    "On the MX750, CP2 already holds CP6.",
-    "R11 holds R01 and R04.",
-    "And R12 holds R01, R02, R03 and R04.",
-    "Some codes bring another code automatically. For example, B03 or K14 adds B06. That is normal."
+    "Some codes are bundles. One code holds several things.",
+    "U18 is the default software package. It holds several tools, for example the drug calculator on the MX450, MX500 and MX550.",
+    "P02 is the full sepsis protocol. Sepsis screening, P01, is already in it.",
+    "R11 is a Masimo bundle, with R01 and R04.",
+    "R12 is the bigger Masimo bundle, with R01 to R04.",
+    "So when you see U18, P02, R11 or R12, think package. One line on the order, several things inside."
    ],
    "cues": [
     0.6,
-    6.73,
-    16.61,
-    26.81,
-    38.12,
-    42.43,
-    47.96,
-    52.64,
-    59.98
+    5.89,
+    18.96,
+    26.88,
+    32.73,
+    38.79
    ],
-   "dur": 70.99,
-   "audio": "audio/s15.mp3",
-   "bytes": 497598,
-   "total": 497598
+   "dur": 49.49,
+   "audio": "audio/s14.mp3",
+   "bytes": 347107,
+   "total": 347107
   },
   {
    "sec": 3,
@@ -2070,6 +2095,71 @@ window.MODULE = {
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: what is this accessory group for?",
+    "rounds": [
+     {
+      "q": "NBP",
+      "o": [
+       "Arm cuffs and air hoses",
+       "Batteries",
+       "CO2 sampling lines"
+      ],
+      "a": 0,
+      "why": "NBP = non-invasive blood pressure.",
+      "hint": "It goes around the arm.",
+      "img": "img/cuffB.jpg"
+     },
+     {
+      "q": "Capnography",
+      "o": [
+       "ECG wires",
+       "CO2 sensors, adapters and lines",
+       "Temperature probes"
+      ],
+      "a": 1,
+      "why": "Capnography = CO2.",
+      "hint": "CO2 in the breath.",
+      "img": "img/989803144591.jpg"
+     },
+     {
+      "q": "ECG",
+      "o": [
+       "Finger sensors",
+       "Paper rolls",
+       "Electrodes, lead sets and trunk cables"
+      ],
+      "a": 2,
+      "why": "ECG = heart signal, with coloured wires.",
+      "hint": "Coloured wires.",
+      "img": "img/989803145121.jpg"
+     },
+     {
+      "q": "IBP",
+      "o": [
+       "Dual pressure adapter",
+       "Arm cuff",
+       "Battery adapter"
+      ],
+      "a": 0,
+      "why": "IBP = invasive blood pressure. Not the arm cuff.",
+      "hint": "I is for invasive.",
+      "img": "img/989803199741.jpg"
+     },
+     {
+      "q": "Pouches",
+      "o": [
+       "Keep cuffs clean",
+       "Carry the telemetry device",
+       "Hold batteries"
+      ],
+      "a": 1,
+      "why": "The patient carries the telemetry device in it.",
+      "hint": "The patient walks with it.",
+      "img": "img/989803210401.jpg"
+     }
+    ]
+   },
    "captions": [
     "There are one hundred and ninety-seven accessories, in only thirteen groups. Find the group first, then the exact code. Press each group."
    ],
@@ -2077,35 +2167,35 @@ window.MODULE = {
     0.6
    ],
    "dur": 11.65,
-   "audio": "audio/s16.mp3",
+   "audio": "audio/s15.mp3",
    "bytes": 82147,
    "total": 503105
   },
   {
    "sec": 3,
-   "title": "SpO2: match the plug",
+   "title": "SpO2: sensor or adapter cable",
    "blocks": [
     {
      "type": "cards",
      "items": [
       {
        "k": "8-pin",
-       "t": "Plugs in directly",
-       "d": "Example: 989803144371 (M1191B), adult over 50 kg, 2 m",
+       "t": "Sensor, plugs in directly",
+       "d": "Example: 989803144371 (M1191B), adult, 2 m",
        "no": "",
        "img": "img/989803144371.jpg"
       },
       {
        "k": "9-pin",
-       "t": "Needs an adapter cable",
-       "d": "Example: 989803128591 (M1191T), adult over 50 kg, 0.45 m",
-       "no": "Does not fit an 8-pin socket alone",
+       "t": "Sensor, goes with an adapter cable",
+       "d": "Example: 989803128591 (M1191T), adult, 0.45 m",
+       "no": "",
        "img": "img/989803128591.jpg"
       },
       {
        "k": "Cable",
        "t": "The adapter cable",
-       "d": "989803105691 (M1943A), 1.1 m. The 3 m one is 989803128651 (M1943AL)",
+       "d": "989803105691 (M1943A), 1.1 m. It joins a 9-pin sensor to an 8-pin socket",
        "no": "Not a sensor",
        "img": "img/989803105691.jpg"
       }
@@ -2114,91 +2204,90 @@ window.MODULE = {
     {
      "type": "table",
      "head": [
-      "Hospital brand",
-      "SP code",
-      "Cable in the catalogue"
+      "Words in the name",
+      "What they mean"
      ],
      "items": [
       {
        "cells": [
-        "Nellcor OxiMax",
-        "SP6",
-        "989803136591 (M1943NL). SP6 already includes one"
+        "Adult, pediatric, infant, neonatal",
+        "Patient size. The weight range in kg is in the catalogue"
        ]
       },
       {
        "cells": [
-        "Masimo rainbow",
-        "SP5",
-        "rainbow SET cables: 989803186471, 989803186531"
+        "Reusable or disposable",
+        "Used many times, or thrown away after use"
        ]
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: fits an 8-pin socket?",
+    "title": "Your turn: what is it?",
     "rounds": [
      {
-      "q": "Adult sensor, 8-pin connector, 3 m (989803144381)",
+      "q": "989803144371",
       "o": [
-       "Fits",
-       "Needs adapter"
+       "Adult SpO2 sensor",
+       "Adapter cable",
+       "Battery"
       ],
       "a": 0,
-      "why": "8-pin goes straight in.",
-      "hint": "Read the plug type.",
-      "img": null
+      "why": "It goes on the finger of an adult.",
+      "hint": "It goes on a finger.",
+      "img": "img/989803144371.jpg"
      },
      {
-      "q": "Infant disposable sensor, 9-pin D-sub (989803205841)",
+      "q": "989803105691",
       "o": [
-       "Fits",
-       "Needs adapter"
+       "Finger sensor",
+       "Adapter cable for a 9-pin sensor",
+       "ECG lead set"
       ],
       "a": 1,
-      "why": "9-pin needs 989803105691 or 989803128651.",
-      "hint": "9-pin into an 8-pin socket?",
-      "img": null
+      "why": "It joins a 9-pin sensor to an 8-pin socket.",
+      "hint": "It is not a sensor.",
+      "img": "img/989803105691.jpg"
      },
      {
-      "q": "Patient is a child of 25 kg. Which reusable sensor?",
+      "q": "“Disposable” in a sensor name means?",
       "o": [
-       "989803144371, over 50 kg",
-       "989803205871, 15 to 50 kg",
-       "989803205881, 1 to 4 kg"
+       "For adults only",
+       "Used many times",
+       "Thrown away after use"
       ],
-      "a": 1,
-      "why": "25 kg is between 15 and 50 kg.",
-      "hint": "Check the weight range.",
+      "a": 2,
+      "why": "Reusable is the opposite.",
+      "hint": "The opposite of reusable.",
       "img": null
      }
     ]
    },
    "captions": [
-    "For SpO2, look at two things: the plug, and the patient weight.",
-    "Eight pin plugs in directly.",
-    "Nine pin, also called D-sub, does not fit an eight pin socket alone. It needs an adapter cable.",
-    "This is the adapter cable. It comes in one point one metre and three metres. It is not a sensor.",
-    "For Nellcor, SP6 already includes one adapter cable.",
-    "For Masimo rainbow, the rainbow SET cables are ordered separately."
+    "In the SpO2 group you see two kinds of items: sensors, and adapter cables.",
+    "A sensor with an eight pin plug goes into the eight pin socket directly.",
+    "A sensor with a nine pin plug goes together with an adapter cable.",
+    "This is the adapter cable. It joins a nine pin sensor to an eight pin socket. It is not a sensor.",
+    "Adult, pediatric, infant or neonatal is the patient size.",
+    "Reusable is used many times. Disposable is thrown away after use."
    ],
    "cues": [
     0.6,
-    6.11,
-    9.39,
-    18.02,
-    26.45,
-    31.61
+    7.56,
+    12.72,
+    17.76,
+    26.17,
+    32.21
    ],
-   "dur": 36.9,
-   "audio": "audio/s17.mp3",
-   "bytes": 258969,
-   "total": 258969
+   "dur": 38.87,
+   "audio": "audio/s16.mp3",
+   "bytes": 272867,
+   "total": 272867
   },
   {
    "sec": 3,
-   "title": "CO2: stay in one family",
+   "title": "CO2: four families",
    "blocks": [
     {
      "type": "table",
@@ -2251,34 +2340,44 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "Then check: with or without O2 delivery, patient size, nasal or oral/nasal, intubated or not."
+       "t": "Other words in the name: nasal = nose. Oral/nasal = mouth and nose. Intubated = patient has a breathing tube."
       }
      ]
     }
    ],
    "act": {
-    "title": "Your turn: which family?",
+    "title": "Your turn: what is it?",
     "rounds": [
      {
-      "q": "“Cannula - LoFlo - CO2 Nasal - Adult”",
+      "q": "989803144591 (M2741A)",
       "o": [
-       "LoFlo",
-       "Mainstream",
-       "Microstream Advance",
-       "CapnoTrak"
+       "LoFlo sidestream CO2 sensor",
+       "SpO2 sensor",
+       "Temperature probe"
       ],
       "a": 0,
-      "why": "The name says LoFlo.",
-      "hint": "Read the name again.",
+      "why": "LoFlo sidestream, it measures CO2.",
+      "hint": "It is in the CO2 group.",
+      "img": "img/989803144591.jpg"
+     },
+     {
+      "q": "“Cannula - LoFlo - CO2 Nasal - Adult”. Where does it go?",
+      "o": [
+       "On the finger",
+       "In the nose",
+       "Around the arm"
+      ],
+      "a": 1,
+      "why": "Nasal = nose. It takes a sample of the breath.",
+      "hint": "Read the word nasal.",
       "img": null
      },
      {
-      "q": "“Oral/nasal sampling line, adult, 2 m”",
+      "q": "“Oral/nasal sampling line, adult, 2 m”. Which family?",
       "o": [
        "LoFlo",
        "Mainstream",
-       "Microstream Advance",
-       "CapnoTrak"
+       "Microstream Advance"
       ],
       "a": 2,
       "why": "“Sampling line” = Microstream Advance.",
@@ -2286,55 +2385,43 @@ window.MODULE = {
       "img": null
      },
      {
-      "q": "“Airway Adapter Set H - ET >4.0 mm”",
+      "q": "What are all four families for?",
       "o": [
-       "LoFlo",
-       "Mainstream",
-       "Microstream Advance",
-       "CapnoTrak"
+       "Measuring CO2 in the breath",
+       "Measuring blood pressure",
+       "Measuring temperature"
       ],
       "a": 0,
-      "why": "Set H belongs to LoFlo, with humidification.",
-      "hint": "Clue: Set H.",
-      "img": null
-     },
-     {
-      "q": "Customer has a LoFlo sensor. Send Microstream sampling lines?",
-      "o": [
-       "Yes",
-       "No, stay in the LoFlo family"
-      ],
-      "a": 1,
-      "why": "Parts stay in one family.",
-      "hint": "Do not mix families.",
+      "why": "All of them are capnography.",
+      "hint": "Capnography.",
       "img": null
      }
     ]
    },
    "captions": [
-    "CO2 has sixty-nine codes, but only four families. Do not mix parts of one family with another.",
+    "CO2 has sixty-nine codes, but only four families. The name tells you the family.",
     "LoFlo sidestream. Look for the word LoFlo, or Set H.",
     "Mainstream. A sensor with airway adapters, chosen by tube size.",
     "Microstream Advance. Sampling lines only.",
     "CapnoTrak. Cannulas, adapter sets and tubing.",
-    "Then check four things: with or without oxygen delivery, patient size, nasal or oral-nasal, and intubated or not."
+    "Other words in the name. Nasal means nose. Oral-nasal means mouth and nose. Intubated means the patient has a breathing tube."
    ],
    "cues": [
     0.6,
-    8.78,
-    14.65,
-    21.14,
-    26.07,
-    31.17
+    7.58,
+    13.45,
+    19.94,
+    24.87,
+    29.96
    ],
-   "dur": 41.05,
-   "audio": "audio/s18.mp3",
-   "bytes": 288044,
-   "total": 288044
+   "dur": 41.25,
+   "audio": "audio/s17.mp3",
+   "bytes": 289507,
+   "total": 289507
   },
   {
    "sec": 3,
-   "title": "ECG: three parts, same lead number",
+   "title": "ECG: three parts",
    "blocks": [
     {
      "type": "cards",
@@ -2365,20 +2452,20 @@ window.MODULE = {
     {
      "type": "table",
      "head": [
-      "Check",
-      "Why"
+      "Words in the name",
+      "What they mean"
      ],
      "items": [
       {
        "cells": [
-        "Number of leads",
-        "Lead set and trunk cable must match"
+        "3-lead, 5-lead, 10-lead",
+        "How many wires go to the patient"
        ]
       },
       {
        "cells": [
         "AAMI or IEC",
-        "Two wire colour systems, each with its own order code. Ask which one the hospital uses"
+        "Two wire colour systems, each with its own code"
        ]
       },
       {
@@ -2397,80 +2484,82 @@ window.MODULE = {
     }
    ],
    "act": {
-    "title": "Your turn: build one 3-lead IEC set",
+    "title": "Your turn: which part is it?",
     "rounds": [
      {
-      "q": "Pick the lead set",
+      "q": "989803101681",
       "o": [
-       "989803145121, 3-lead snap, IEC",
-       "989803145111, 3-lead snap, AAMI",
-       "989803145001, 5-lead snap, IEC"
+       "Electrode: sticks on the skin",
+       "Lead set: the coloured wires",
+       "Trunk cable: goes to the monitor"
       ],
       "a": 0,
-      "why": "3 leads and IEC.",
-      "hint": "Two things must be right: 3-lead and IEC.",
-      "img": null
+      "why": "40493E is an electrode.",
+      "hint": "It is round and sticky.",
+      "img": "img/989803101681.jpg"
      },
      {
-      "q": "Pick the trunk cable",
+      "q": "989803145121",
       "o": [
-       "989803145061, 5-lead",
-       "989803145071, 3-lead",
-       "989803125831, 10-lead"
+       "Electrode: sticks on the skin",
+       "Lead set: the coloured wires",
+       "Trunk cable: goes to the monitor"
       ],
       "a": 1,
-      "why": "3-lead set, 3-lead trunk.",
-      "hint": "Match the lead number.",
-      "img": null
+      "why": "3-lead set, snap, IEC.",
+      "hint": "Look at the colours.",
+      "img": "img/989803145121.jpg"
      },
      {
-      "q": "Pick the electrode for a snap lead set",
+      "q": "989803145071",
       "o": [
-       "989803101681, connector: snap",
-       "989803100521, pre-wired, connector: DIN"
+       "Electrode: sticks on the skin",
+       "Lead set: the coloured wires",
+       "Trunk cable: goes to the monitor"
+      ],
+      "a": 2,
+      "why": "3-lead trunk cable.",
+      "hint": "One thick cable.",
+      "img": "img/989803145071.jpg"
+     },
+     {
+      "q": "AAMI and IEC are?",
+      "o": [
+       "Two wire colour systems",
+       "Two monitor brands",
+       "Two patient sizes"
       ],
       "a": 0,
-      "why": "Snap wire, snap electrode.",
-      "hint": "The lead set is a snap type.",
-      "img": null
-     },
-     {
-      "q": "Hospital uses IEC, but only the AAMI set is on the order. What do you do?",
-      "o": [
-       "Send it, same shape",
-       "Stop and check"
-      ],
-      "a": 1,
-      "why": "AAMI and IEC are different colour systems with different codes.",
-      "hint": "The colours do not match.",
+      "why": "Same job, different wire colours, different codes.",
+      "hint": "Think of the wire colours.",
       "img": null
      }
     ]
    },
    "captions": [
-    "An ECG set has three parts, and the number of leads must match.",
+    "An ECG set has three parts. ECG shows the heart signal.",
     "One. The electrode sticks on the skin.",
     "Two. The lead set: the coloured wires.",
     "Three. The trunk cable goes to the monitor.",
-    "Check the number of leads. The lead set and the trunk cable must match.",
-    "Check the colour system. AAMI and IEC each have their own order code. Ask which one the hospital uses.",
+    "Three lead, five lead or ten lead is how many wires go to the patient.",
+    "AAMI and IEC are two wire colour systems. Each one has its own code.",
     "Snap or grabber is how the wire holds the electrode.",
     "OR in the name means operating room."
    ],
    "cues": [
     0.6,
-    6.34,
-    10.72,
-    15.29,
-    19.37,
-    25.01,
-    34.08,
-    38.59
+    6.81,
+    11.19,
+    15.76,
+    19.84,
+    25.67,
+    32.93,
+    37.45
    ],
-   "dur": 42.67,
-   "audio": "audio/s19.mp3",
-   "bytes": 299381,
-   "total": 299381
+   "dur": 41.52,
+   "audio": "audio/s18.mp3",
+   "bytes": 291335,
+   "total": 291335
   },
   {
    "sec": 3,
@@ -2487,8 +2576,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffA.jpg",
        "clip": [
-        136638,
-        174167
+        137187,
+        174716
        ]
       },
       {
@@ -2498,8 +2587,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffB.jpg",
        "clip": [
-        174167,
-        215902
+        174716,
+        216451
        ]
       },
       {
@@ -2509,8 +2598,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffC.jpg",
        "clip": [
-        215902,
-        267877
+        216451,
+        268426
        ]
       },
       {
@@ -2520,8 +2609,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffAdult.jpg",
        "clip": [
-        267877,
-        317475
+        268426,
+        318024
        ]
       },
       {
@@ -2531,8 +2620,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffE.jpg",
        "clip": [
-        317475,
-        361222
+        318024,
+        361771
        ]
       },
       {
@@ -2542,8 +2631,8 @@ window.MODULE = {
        "no": "",
        "img": "img/cuffThigh.jpg",
        "clip": [
-        361222,
-        400214
+        361771,
+        400763
        ]
       }
      ]
@@ -2558,69 +2647,69 @@ window.MODULE = {
     }
    ],
    "act": {
-    "title": "Your turn: which cuff?",
+    "title": "Your turn: read the cuff",
     "rounds": [
      {
-      "q": "Limb is 38 cm",
+      "q": "What does this cuff measure?",
       "o": [
+       "Oxygen level",
+       "Blood pressure",
+       "Temperature"
+      ],
+      "a": 1,
+      "why": "NBP = non-invasive blood pressure.",
+      "hint": "It goes around the arm.",
+      "img": "img/cuffC.jpg"
+     },
+     {
+      "q": "989803147851, limb 14 to 21.5 cm",
+      "o": [
+       "Pediatric",
        "Adult",
-       "Large adult",
        "Thigh"
       ],
-      "a": 1,
-      "why": "Large adult: 35 to 45 cm.",
-      "hint": "Adult stops at 36 cm.",
+      "a": 0,
+      "why": "Pediatric cuff, green.",
+      "hint": "It is a small limb.",
+      "img": "img/cuffB.jpg"
+     },
+     {
+      "q": "What do the centimetres on a cuff mean?",
+      "o": [
+       "Length of the air hose",
+       "Size of the monitor",
+       "Size of the limb it fits"
+      ],
+      "a": 2,
+      "why": "It is the measurement around the arm or thigh.",
+      "hint": "By limb, not by age.",
       "img": null
      },
      {
-      "q": "Limb is 18 cm",
+      "q": "Gentle Care cuffs are?",
       "o": [
-       "Infant",
-       "Pediatric",
-       "Small adult"
+       "Reusable, 1 per pack",
+       "Disposable, 10 per pack"
       ],
       "a": 1,
-      "why": "Pediatric: 14 to 21.5 cm.",
-      "hint": "Infant stops at 15 cm.",
-      "img": null
-     },
-     {
-      "q": "Limb is 31 cm",
-      "o": [
-       "Small adult",
-       "Adult",
-       "Large adult"
-      ],
-      "a": 1,
-      "why": "Adult: 27.5 to 36 cm.",
-      "hint": "Small adult stops at 28.5 cm.",
-      "img": null
-     },
-     {
-      "q": "Hospital wants disposable cuffs",
-      "o": [
-       "Easy Care",
-       "Gentle Care"
-      ],
-      "a": 1,
-      "why": "Gentle Care = disposable, 10 per pack.",
+      "why": "Easy Care is the reusable one.",
       "hint": "Easy Care is reusable.",
       "img": null
      }
     ]
    },
    "captions": [
-    "Choose a blood pressure cuff by the limb size in centimetres, not by age. Press each cuff.",
+    "Blood pressure cuffs are sized by the limb in centimetres, not by age. Press each cuff.",
     "These are Easy Care cuffs: reusable, one per pack. Gentle Care is disposable, ten per pack. Soft neonatal cuffs come forty per pack."
    ],
    "cues": [
     0.6,
-    7.88
+    7.97
    ],
-   "dur": 19.42,
-   "audio": "audio/s20.mp3",
-   "bytes": 136638,
-   "total": 400214
+   "dur": 19.51,
+   "audio": "audio/s19.mp3",
+   "bytes": 137187,
+   "total": 400763
   },
   {
    "sec": 3,
@@ -2680,46 +2769,60 @@ window.MODULE = {
     }
    ],
    "act": {
-    "title": "Your turn: what did the customer ask for?",
+    "title": "Your turn: what is it?",
     "rounds": [
      {
-      "q": "“Battery for our X3”",
+      "q": "989803196521",
       "o": [
-       "989803202201",
-       "989803196521",
-       "989803205801"
-      ],
-      "a": 1,
-      "why": "989803196521 = X3 / MX100 battery.",
-      "hint": "One is a charger adapter, one is for the MX40.",
-      "img": null
-     },
-     {
-      "q": "“Oral temperature probe”",
-      "o": [
-       "989803143381",
-       "989803143391"
+       "X3 / MX100 battery",
+       "Charger adapter",
+       "MX40 battery"
       ],
       "a": 0,
-      "why": "...381 = oral. ...391 = rectal.",
-      "hint": "One digit makes the difference.",
-      "img": null
+      "why": "...196521 is the battery. ...202201 is the charger adapter.",
+      "hint": "It gives power.",
+      "img": "img/989803196521.jpg"
      },
      {
-      "q": "“Three MX40 batteries in one pack”",
+      "q": "989803109871 (M4816A)",
       "o": [
-       "989803205801",
-       "989803205811"
+       "ECG electrodes",
+       "Recorder paper, 50 mm",
+       "Calibration gas"
       ],
       "a": 1,
-      "why": "...811 = 3 pack.",
-      "hint": "...801 is a single battery.",
-      "img": null
+      "why": "Paper for the recorder, 10 rolls.",
+      "hint": "It is a roll.",
+      "img": "img/989803109871.jpg"
+     },
+     {
+      "q": "989803143381",
+      "o": [
+       "Rectal temperature probe",
+       "SpO2 sensor",
+       "Oral temperature probe"
+      ],
+      "a": 2,
+      "why": "...381 = oral. ...391 = rectal.",
+      "hint": "It is used in the mouth.",
+      "img": "img/989803143381.jpg"
+     },
+     {
+      "q": "989803199741",
+      "o": [
+       "Dual IBP adapter",
+       "Arm cuff",
+       "CO2 sensor"
+      ],
+      "a": 0,
+      "why": "It connects two pressure transducers.",
+      "hint": "It joins two pressure lines.",
+      "img": "img/989803199741.jpg"
      }
     ]
    },
    "captions": [
-    "These codes are easy to mix up. Read the full name before you type the code.",
+    "These codes are easy to mix up. Read the full name, not only the number.",
     "The X3 and MX100 battery. Not the charger adapter.",
     "The MX40 battery, one pack. Not the three pack.",
     "Recorder paper, fifty millimetres, ten rolls. The other one is wider, with five rolls.",
@@ -2729,173 +2832,70 @@ window.MODULE = {
    ],
    "cues": [
     0.6,
-    6.88,
-    13.07,
-    18.28,
-    25.62,
-    30.32,
-    39.97
+    7.54,
+    13.73,
+    18.94,
+    26.27,
+    30.97,
+    40.62
    ],
-   "dur": 45.56,
-   "audio": "audio/s21.mp3",
-   "bytes": 319495,
-   "total": 319495
+   "dur": 46.21,
+   "audio": "audio/s20.mp3",
+   "bytes": 324249,
+   "total": 324249
   },
   {
    "sec": 4,
-   "title": "Check the order: OK or stop?",
+   "title": "Read an order from sales",
    "blocks": [
     {
-     "type": "list",
+     "type": "table",
+     "head": [
+      "Line on the order",
+      "What it is"
+     ],
      "items": [
       {
-       "t": "Six orders. Read every code on the line"
+       "cells": [
+        "866471",
+        "IntelliVue MX750, the screen"
+       ]
       },
       {
-       "t": "OK = nothing wrong. Stop = something does not fit, is double, or is missing"
+       "cells": [
+        "866471_A12",
+        "Up to 12 live waves on the screen"
+       ]
       },
       {
-       "t": "All six must be right to continue"
-      }
-     ]
-    }
-   ],
-   "act": {
-    "title": "OK or stop?",
-    "rounds": [
-     {
-      "q": "866471_A04 + 866471_H12",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 1,
-      "why": "On the MX750, A04 goes only with H1M.",
-      "hint": "Think about the A04 trap.",
-      "img": null
-     },
-     {
-      "q": "867030_SP6 + 867030_B03",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 1,
-      "why": "B03 needs SP1.",
-      "hint": "Which SP code does B03 need?",
-      "img": null
-     },
-     {
-      "q": "866470_H12 + 866470_A12 + MMX with SP1",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 0,
-      "why": "Screen, waves, care area and module are all there.",
-      "hint": "Check: screen, waves, module. Is anything missing?",
-      "img": null
-     },
-     {
-      "q": "866064_P01 + 866064_P02",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 1,
-      "why": "P02 already contains P01.",
-      "hint": "Is one of them inside the other?",
-      "img": null
-     },
-     {
-      "q": "866066 alone. The hospital has no module",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 1,
-      "why": "The MX550 does not measure on its own. Ask about X3 or MMX.",
-      "hint": "What takes the measurements?",
-      "img": null
-     },
-     {
-      "q": "989803128591 (9-pin) for an 8-pin socket, nothing else",
-      "o": [
-       "OK",
-       "Stop"
-      ],
-      "a": 1,
-      "why": "Add adapter cable 989803105691.",
-      "hint": "Look at the plug.",
-      "img": null
-     }
-    ]
-   },
-   "captions": [
-    "Now you check real order lines.",
-    "There are six orders. Read every code on the line.",
-    "Press OK if nothing is wrong. Press Stop if something does not fit, is double, or is missing.",
-    "All six must be right to continue."
-   ],
-   "cues": [
-    0.6,
-    4.03,
-    8.88,
-    16.33
-   ],
-   "dur": 20.06,
-   "audio": "audio/s22.mp3",
-   "bytes": 141027,
-   "total": 141027
-  },
-  {
-   "sec": 4,
-   "title": "Before you send the order",
-   "blocks": [
-    {
-     "type": "cards",
-     "items": [
-      {
-       "k": "1",
-       "t": "Base right?",
-       "d": "6 digits match the monitor asked for",
-       "no": "",
-       "img": ""
+       "cells": [
+        "866471_H12",
+        "Intensive Care Software"
+       ]
       },
       {
-       "k": "2",
-       "t": "Module there?",
-       "d": "MX450 to MX850 need X3 or MMX",
-       "no": "",
-       "img": ""
+       "cells": [
+        "867036",
+        "IntelliVue MMX, the measurement module"
+       ]
       },
       {
-       "k": "3",
-       "t": "Rules met?",
-       "d": "One A, one H, one SP where required",
-       "no": "",
-       "img": ""
+       "cells": [
+        "867036_SP1",
+        "Philips FAST SpO2 technology"
+       ]
       },
       {
-       "k": "4",
-       "t": "Nothing double?",
-       "d": "Check U18, P02, CP2, R11, R12",
-       "no": "",
-       "img": ""
+       "cells": [
+        "989803144371",
+        "Adult SpO2 sensor"
+       ]
       },
       {
-       "k": "5",
-       "t": "Accessories match?",
-       "d": "Brand, plug, leads, size, pack",
-       "no": "",
-       "img": ""
-      },
-      {
-       "k": "6",
-       "t": "Not sure?",
-       "d": "Stop. Ask the product specialist",
-       "no": "",
-       "img": ""
+       "cells": [
+        "989803147871",
+        "Easy Care cuff, adult"
+       ]
       }
      ]
     },
@@ -2903,35 +2903,114 @@ window.MODULE = {
      "type": "note",
      "items": [
       {
-       "t": "The final order is always built in the IntelliVue configurator. This module helps you read codes. It does not replace the configurator."
+       "t": "Example only, to practise reading. Sales makes the real configuration, and you follow it. Not clear? Ask the sales person."
       }
      ]
     }
    ],
+   "act": {
+    "title": "Your turn: another order. What is each line?",
+    "rounds": [
+     {
+      "q": "866066",
+      "o": [
+       "IntelliVue MX550, 15 inch monitor",
+       "SpO2 sensor",
+       "Nurse call"
+      ],
+      "a": 0,
+      "why": "6 digits = base product. 866066 is the MX550.",
+      "hint": "6 digits.",
+      "img": "img/866066.jpg"
+     },
+     {
+      "q": "866066_H32",
+      "o": [
+       "Wi-Fi",
+       "Software for the operating room",
+       "Extra battery"
+      ],
+      "a": 1,
+      "why": "H32 = Anesthesia.",
+      "hint": "H = care area.",
+      "img": null
+     },
+     {
+      "q": "866066_J35",
+      "o": [
+       "Wi-Fi",
+       "Recorder",
+       "Bed hanger"
+      ],
+      "a": 0,
+      "why": "J35 = Wi-Fi.",
+      "hint": "J = how it connects.",
+      "img": null
+     },
+     {
+      "q": "867030",
+      "o": [
+       "Arm cuff",
+       "Printer module",
+       "IntelliVue X3, measurement module"
+      ],
+      "a": 2,
+      "why": "867030 = X3.",
+      "hint": "It takes the measurements.",
+      "img": "img/867030.jpg"
+     },
+     {
+      "q": "867030_E24",
+      "o": [
+       "Up to 24 waves",
+       "One extra battery",
+       "24 month warranty"
+      ],
+      "a": 1,
+      "why": "E24 = one extra battery.",
+      "hint": "E = hardware.",
+      "img": null
+     },
+     {
+      "q": "989803145121",
+      "o": [
+       "3-lead ECG lead set",
+       "CO2 sensor",
+       "Recorder paper"
+      ],
+      "a": 0,
+      "why": "The coloured ECG wires.",
+      "hint": "Coloured wires.",
+      "img": "img/989803145121.jpg"
+     }
+    ]
+   },
    "captions": [
-    "Six checks before you send any order.",
-    "One. Is the base code right?",
-    "Two. Is the module there?",
-    "Three. Are the rules met? One A, one H, one SP, where required.",
-    "Four. Is nothing double?",
-    "Five. Do the accessories match? Brand, plug, leads, size and pack.",
-    "Six. Not sure? Stop, and ask the product specialist.",
-    "The final order is always built in the IntelliVue configurator. Well done. Press Next to get your completion code."
+    "Last part. Here is an example of an order from sales. Read each line, and know what it is.",
+    "866471 is the MX750. The screen.",
+    "A12: up to twelve live waves on the screen.",
+    "H12: Intensive Care Software.",
+    "867036 is the MMX. The measurement module.",
+    "SP1: Philips FAST SpO2 technology.",
+    "And two accessories. An adult SpO2 sensor.",
+    "And an Easy Care cuff, adult size.",
+    "This is an example only, to practise reading. Sales makes the real configuration, and you follow it. If something is not clear, ask the sales person."
    ],
    "cues": [
     0.6,
-    4.19,
-    7.93,
-    11.09,
-    18.84,
-    22.15,
-    29.69,
-    36.36
+    9.04,
+    16.96,
+    21.89,
+    25.68,
+    32.71,
+    38.22,
+    43.61,
+    47.84
    ],
-   "dur": 45.78,
-   "audio": "audio/s23.mp3",
-   "bytes": 321141,
-   "total": 321141
+   "dur": 59.28,
+   "audio": "audio/s21.mp3",
+   "bytes": 415678,
+   "total": 415678
   }
  ],
  "checks": {
@@ -2947,98 +3026,110 @@ window.MODULE = {
     "why": "6 digits = base product. H12 is the option."
    },
    {
-    "q": "“Pick one - Required” means?",
+    "q": "A 12-digit code that starts with 989803 is what?",
     "o": [
-     "Zero or one",
-     "Exactly one on the order",
-     "As many as you like"
+     "A monitor",
+     "An accessory",
+     "A software option"
     ],
     "a": 1,
-    "why": "None is wrong, two is wrong."
+    "why": "Sensors, cables, cuffs and batteries have 12 digits."
    }
   ],
   "1": [
    {
-    "q": "Which monitor has its measurements built in?",
+    "q": "Which part takes the measurements from the patient?",
     "o": [
-     "MX550",
-     "MX850",
-     "MX100"
-    ],
-    "a": 2,
-    "why": "The MX100 needs no separate module."
-   },
-   {
-    "q": "An MX750 order has no module. What do you do?",
-    "o": [
-     "Send it",
-     "Ask about X3 or MMX",
-     "Add a battery"
+     "The screen, like the MX850",
+     "The measurement module, like the X3 or MMX",
+     "The Wi-Fi option"
     ],
     "a": 1,
-    "why": "The hospital may already have one, so ask."
+    "why": "The screen only shows the numbers and waves."
+   },
+   {
+    "q": "What is special about the MX100?",
+    "o": [
+     "Its measurements are built in",
+     "It is the biggest screen",
+     "It is an accessory"
+    ],
+    "a": 0,
+    "why": "It works without a separate module."
    }
   ],
   "2": [
    {
-    "q": "NICU wants care area software for an MX550. Which code?",
+    "q": "What is H22?",
     "o": [
-     "H12",
-     "H22",
-     "H72"
+     "Software for newborn care",
+     "A battery",
+     "A wall mount"
     ],
-    "a": 1,
+    "a": 0,
     "why": "H22 = Neonatal Care."
    },
    {
-    "q": "Customer wants Masimo rainbow R12. Which SP code?",
+    "q": "What does A08 tell you?",
     "o": [
-     "SP1",
-     "SP6",
-     "SP5"
+     "8 measurements",
+     "8 inch screen",
+     "Up to 8 live waves"
     ],
     "a": 2,
-    "why": "Every R code needs SP5."
+    "why": "The number is the waves."
    },
    {
-    "q": "U18 is on an MX500 order. Add C54 too?",
+    "q": "What is J35?",
     "o": [
-     "No, it is already inside",
-     "Yes, always"
+     "Nurse call",
+     "Wi-Fi",
+     "USB port"
+    ],
+    "a": 1,
+    "why": "J = how the monitor connects."
+   },
+   {
+    "q": "What does the 867040 Capnography Extension add?",
+    "o": [
+     "CO2",
+     "Cardiac output only",
+     "A printer"
     ],
     "a": 0,
-    "why": "U18 on the MX500 holds C05, C10, C54, C60 and P02."
+    "why": "Capnography = CO2."
    }
   ],
   "3": [
    {
-    "q": "9-pin SpO2 sensor, 8-pin socket. What is missing?",
+    "q": "What does an SpO2 sensor measure?",
     "o": [
-     "A battery",
-     "An adapter cable",
-     "Nothing"
+     "Blood pressure",
+     "Oxygen level in the blood",
+     "Temperature"
     ],
     "a": 1,
-    "why": "Use 989803105691 or the 3 m version."
+    "why": "Usually on the finger."
    },
    {
-    "q": "Limb is 38 cm. Which Easy Care cuff?",
+    "q": "What is 989803105691?",
     "o": [
-     "Adult",
-     "Thigh",
-     "Large adult"
+     "Adapter cable for a 9-pin SpO2 sensor",
+     "Arm cuff",
+     "ECG electrode"
+    ],
+    "a": 0,
+    "why": "It joins a 9-pin sensor to an 8-pin socket."
+   },
+   {
+    "q": "What is an ECG lead set?",
+    "o": [
+     "The sticker on the skin",
+     "The monitor stand",
+     "The coloured wires"
     ],
     "a": 2,
-    "why": "Large adult: 35 to 45 cm."
-   },
-   {
-    "q": "The hospital uses IEC. Can you send the AAMI lead set?",
-    "o": [
-     "Yes, same thing",
-     "No, find the IEC code"
-    ],
-    "a": 1,
-    "why": "Two colour systems, two order codes."
+    "why": "Electrode, lead set, trunk cable."
    }
   ]
  }
